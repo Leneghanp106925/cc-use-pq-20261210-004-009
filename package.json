@@ -8,7 +8,9 @@
     "start": "node server.js",
     "build": "node lab/bundle.js",
     "test": "node --test tests/*.test.js",
-    "acceptance": "node lab/run.js"
+    "acceptance": "node lab/run.js",
+    "release:profile": "node lab/release/cli.js profile",
+    "release:compare": "node lab/release/cli.js compare"
   },
   "dependencies": { "playwright-core": "1.56.0", "rollup": "3.29.5" }
 }

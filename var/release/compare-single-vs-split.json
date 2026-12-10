@@ -1,0 +1,163 @@
+{
+  "schema": "hill-release-comparison/v1",
+  "labels": {
+    "base": "split",
+    "current": "single"
+  },
+  "comparability": {
+    "comparable": true,
+    "reasons": [],
+    "basis": {
+      "input": {
+        "a": "babed5601325a4701f28076e6285f6bb5aaf6cfdf72a8c6f1f1c844f1d706e5b",
+        "b": "babed5601325a4701f28076e6285f6bb5aaf6cfdf72a8c6f1f1c844f1d706e5b",
+        "equal": true
+      },
+      "conditions": {
+        "a": "{\"viewport\":{\"width\":390,\"height\":844},\"isMobile\":true,\"hasTouch\":true,\"network\":{\"offline\":false,\"latencyMs\":50,\"downloadBytesPerSecond\":720000,\"uploadBytesPerSecond\":270000},\"cpuThrottlingRate\":3,\"cache\":\"cold\"}",
+        "b": "{\"viewport\":{\"width\":390,\"height\":844},\"isMobile\":true,\"hasTouch\":true,\"network\":{\"offline\":false,\"latencyMs\":50,\"downloadBytesPerSecond\":720000,\"uploadBytesPerSecond\":270000},\"cpuThrottlingRate\":3,\"cache\":\"cold\"}",
+        "equal": true
+      },
+      "chromium": {
+        "a": "141.0.7390.37",
+        "b": "141.0.7390.37",
+        "equal": true
+      },
+      "ledger": {
+        "a": "243c1c41552520dd7ccf0baf87f972cd62716a0418df1b2fa90502aa14cf8248",
+        "b": "243c1c41552520dd7ccf0baf87f972cd62716a0418df1b2fa90502aa14cf8248",
+        "equal": true
+      }
+    }
+  },
+  "material": {
+    "sameLedger": true,
+    "fullFlow": true,
+    "polluted": true
+  },
+  "sufficient": true,
+  "stageRows": [
+    {
+      "stage": "catalog-to-options",
+      "title": "冷缓存：目录到可选单",
+      "pass": {
+        "base": true,
+        "current": true
+      },
+      "elapsedMs": {
+        "current": 140,
+        "base": 207,
+        "diff": -67
+      },
+      "checks": [
+        {
+          "name": "脚本传输（冷缓存，窗口内完成响应）",
+          "unit": "bytes",
+          "limit": 8500,
+          "base": 5899,
+          "current": 0,
+          "diff": -5899,
+          "basePass": true,
+          "currentPass": true
+        }
+      ],
+      "crossStage": {
+        "base": 0,
+        "current": 0
+      }
+    },
+    {
+      "stage": "ledger-to-fillable",
+      "title": "台账打开到首次可填实浇",
+      "pass": {
+        "base": true,
+        "current": true
+      },
+      "elapsedMs": {
+        "current": 180,
+        "base": 194,
+        "diff": -14
+      },
+      "checks": [
+        {
+          "name": "脚本与接口新增传输（窗口内完成响应）",
+          "unit": "bytes",
+          "limit": 11500,
+          "base": 9035,
+          "current": 2911,
+          "diff": -6124,
+          "basePass": true,
+          "currentPass": true
+        },
+        {
+          "name": "首次可填写实浇耗时",
+          "unit": "ms",
+          "limit": 650,
+          "base": 194,
+          "current": 180,
+          "diff": -14,
+          "basePass": true,
+          "currentPass": true
+        }
+      ],
+      "crossStage": {
+        "base": 0,
+        "current": 0
+      }
+    }
+  ],
+  "layout": {
+    "limit": 0.1,
+    "base": 0,
+    "current": 0,
+    "basePass": true,
+    "currentPass": true
+  },
+  "functional": {
+    "base": [
+      {
+        "step": "catalog-options",
+        "status": "confirmed"
+      },
+      {
+        "step": "issue-confirm",
+        "status": "confirmed"
+      },
+      {
+        "step": "first-fillable",
+        "status": "confirmed"
+      },
+      {
+        "step": "delivery-booked",
+        "status": "confirmed"
+      },
+      {
+        "step": "trace-found",
+        "status": "confirmed"
+      }
+    ],
+    "current": [
+      {
+        "step": "catalog-options",
+        "status": "confirmed"
+      },
+      {
+        "step": "issue-confirm",
+        "status": "confirmed"
+      },
+      {
+        "step": "first-fillable",
+        "status": "confirmed"
+      },
+      {
+        "step": "delivery-booked",
+        "status": "confirmed"
+      },
+      {
+        "step": "trace-found",
+        "status": "confirmed"
+      }
+    ]
+  },
+  "warmRows": null
+}

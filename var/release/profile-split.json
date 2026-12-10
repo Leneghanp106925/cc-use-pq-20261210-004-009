@@ -1,0 +1,4705 @@
+{
+  "schema": "hill-release-profile/v1",
+  "label": "split",
+  "startedAt": "2026-12-10T00:54:38.660Z",
+  "finishedAt": "2026-12-10T00:54:46.193Z",
+  "chromium": {
+    "full": "141.0.7390.37",
+    "reported": "141.0.7390.37",
+    "executablePath": "/ms-playwright/chromium-1194/chrome-linux/chrome"
+  },
+  "conditions": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "isMobile": true,
+    "hasTouch": true,
+    "network": {
+      "offline": false,
+      "latencyMs": 50,
+      "downloadBytesPerSecond": 720000,
+      "uploadBytesPerSecond": 270000
+    },
+    "cpuThrottlingRate": 3,
+    "cache": "cold",
+    "fingerprint": "{\"viewport\":{\"width\":390,\"height\":844},\"isMobile\":true,\"hasTouch\":true,\"network\":{\"offline\":false,\"latencyMs\":50,\"downloadBytesPerSecond\":720000,\"uploadBytesPerSecond\":270000},\"cpuThrottlingRate\":3,\"cache\":\"cold\"}"
+  },
+  "input": {
+    "fingerprint": "babed5601325a4701f28076e6285f6bb5aaf6cfdf72a8c6f1f1c844f1d706e5b"
+  },
+  "build": {
+    "mode": "split",
+    "manifestHash": "b3ef9ba271900194df970ca10b7a9a7d97c250188317412199dc245d36c18054",
+    "indexHash": "d76f30ed9b81de4fdbd694e2d826c2b3a6336bdce8cd10cf4171fcf4ce4482f9",
+    "cssHash": "70820610f514d75ad403117fdbe06ad7079dfe63a5c173537197afd6110e597f",
+    "chunks": [
+      {
+        "path": "/assets/main-2647f877.js",
+        "bytes": 6510,
+        "brotli": 2196,
+        "entry": true,
+        "sha256": "2a1dc1c7458d89599ef4ee05cadd79f8173c3180d7288b687041c07a90fd333c",
+        "sources": [
+          "field/main.js",
+          "field/ui.js"
+        ]
+      },
+      {
+        "path": "/assets/record-d2a0033b.js",
+        "bytes": 5599,
+        "brotli": 1911,
+        "entry": false,
+        "sha256": "af2623fb4f284f195cd03e283c51b6ff39e4cad60d3a33c3cd93ab37dfd42329",
+        "sources": [
+          "field/outbox.js",
+          "field/record.js"
+        ]
+      },
+      {
+        "path": "/assets/dispatch-ab70077d.js",
+        "bytes": 2739,
+        "brotli": 1075,
+        "entry": false,
+        "sha256": "21293e1448f35cbda894792fa916b4c50d3aa0ba191fd64491a474eb214f47f7",
+        "sources": [
+          "field/dispatch.js"
+        ]
+      },
+      {
+        "path": "/assets/ledger-29519684.js",
+        "bytes": 5824,
+        "brotli": 1966,
+        "entry": false,
+        "sha256": "bd51912ed0d1198acfb202a937a59297c930eb3e307ab0830cc86e4def862327",
+        "sources": [
+          "field/ledger.js",
+          "field/timeline.js"
+        ]
+      },
+      {
+        "path": "/assets/terrain-c6efb407.js",
+        "bytes": 6179,
+        "brotli": 2198,
+        "entry": false,
+        "sha256": "8064fed714df3963b6d20bf0c468eed9e56478832ba3c79ead7d8b128bd4298f",
+        "sources": [
+          "field/graphics.js",
+          "field/terrain.js"
+        ]
+      }
+    ]
+  },
+  "ledger": {
+    "fingerprint": "243c1c41552520dd7ccf0baf87f972cd62716a0418df1b2fa90502aa14cf8248",
+    "snapshot": {
+      "revision": 5,
+      "observations": [
+        {
+          "id": 1,
+          "plot": "terrace",
+          "at": "2026-12-01T08:55:00.000Z",
+          "receivedAt": "2026-12-01T10:00:00.000Z",
+          "sampled": 10,
+          "alive": 8,
+          "moisture": 12,
+          "symptoms": 4,
+          "observer": "巡山甲",
+          "note": "松针出现成片病斑"
+        },
+        {
+          "id": 2,
+          "plot": "grove",
+          "at": "2026-11-25T08:55:00.000Z",
+          "receivedAt": "2026-12-01T10:00:00.000Z",
+          "sampled": 10,
+          "alive": 6,
+          "moisture": 7,
+          "symptoms": 0,
+          "observer": "巡山甲",
+          "note": "巡查已间隔数日"
+        },
+        {
+          "id": 3,
+          "plot": "ridge",
+          "at": "2026-12-01T09:10:00.000Z",
+          "receivedAt": "2026-12-01T10:00:00.000Z",
+          "sampled": 10,
+          "alive": 8,
+          "moisture": 11,
+          "symptoms": 0,
+          "observer": "巡山甲",
+          "note": "土层干裂，申请紧急补水"
+        }
+      ],
+      "orders": [
+        {
+          "id": 1,
+          "status": "watered",
+          "station": "west",
+          "issuedAt": "2026-12-01T10:04:00.000Z",
+          "crew": "西坡作业班",
+          "picks": [
+            {
+              "id": "ridge",
+              "name": "青石岭",
+              "basis": 3,
+              "liters": 117
+            }
+          ],
+          "route": {
+            "minutes": 22,
+            "legs": [
+              {
+                "from": "west",
+                "to": "ridge",
+                "minutes": 11,
+                "path": [
+                  "west",
+                  "ridge"
+                ]
+              },
+              {
+                "from": "ridge",
+                "to": "west",
+                "minutes": 11,
+                "path": [
+                  "ridge",
+                  "west"
+                ]
+              }
+            ],
+            "feasible": true
+          },
+          "delivery": [
+            {
+              "id": "ridge",
+              "liters": 100
+            }
+          ],
+          "closedAt": null,
+          "wateredAt": "2026-12-01T10:05:00.000Z",
+          "deliveryNote": "按实浇量结算"
+        }
+      ]
+    }
+  },
+  "traceCsvSha256": "eb7f39d9ca0d239df3f640ba8e4651be4fadb9e76675b13fa2e5def3caa8ec41",
+  "functional": {
+    "items": [
+      {
+        "step": "catalog-options",
+        "title": "目录可选单",
+        "status": "confirmed",
+        "detail": "记录页样地可选单渲染，含 6 个样地",
+        "verify": "浏览器页面 /?view=record 的“样地”选择框；GET /api/overview"
+      },
+      {
+        "step": "issue-confirm",
+        "title": "签发正式确认",
+        "status": "confirmed",
+        "orderId": 1,
+        "request": "field-e25a6de2-ffa5-43e4-a335-d0edac37cf52",
+        "detail": "派工 #1 已签发，状态 issued，重开后仍在待出水列表",
+        "verify": "GET /api/orders?status=issued 中派工 #1；办理号 field-e25a6de2-ffa5-43e4-a335-d0edac37cf52"
+      },
+      {
+        "step": "first-fillable",
+        "title": "首次能填实浇",
+        "status": "confirmed",
+        "orderId": 1,
+        "detail": "派工 #1 的实浇输入框可填写",
+        "verify": "浏览器页面 /?view=ledger 中 [data-order-status=\"issued\"] 表单"
+      },
+      {
+        "step": "delivery-booked",
+        "title": "登记确实入账",
+        "status": "confirmed",
+        "orderId": 1,
+        "request": "field-1bc38649-33de-49e5-bb67-8dd273f48dfc",
+        "detail": "派工 #1 状态变为 watered，实浇明细已入账",
+        "verify": "GET /api/orders 中派工 #1 状态 watered 及 delivery 明细；办理号 field-1bc38649-33de-49e5-bb67-8dd273f48dfc"
+      },
+      {
+        "step": "trace-found",
+        "title": "追溯查到记录",
+        "status": "confirmed",
+        "orderId": 1,
+        "detail": "追溯中查到派工 #1 的实浇 100 升",
+        "verify": "GET /api/trace?plot=ridge 与 /api/trace.csv?plot=ridge 中的实浇事件"
+      }
+    ],
+    "confirmed": true,
+    "unknown": [],
+    "failed": []
+  },
+  "budgets": {
+    "stages": [
+      {
+        "stage": "catalog-to-options",
+        "title": "冷缓存：目录到可选单",
+        "basis": "打开目录（/）到记录页可选单可用",
+        "available": true,
+        "elapsedMs": 207,
+        "requests": {
+          "total": 2,
+          "network": 2,
+          "cached": 0
+        },
+        "crossStageRequests": 0,
+        "checks": [
+          {
+            "name": "脚本传输（冷缓存，窗口内完成响应）",
+            "limit": 8500,
+            "unit": "bytes",
+            "actual": 5899,
+            "pass": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "stage": "ledger-to-fillable",
+        "title": "台账打开到首次可填实浇",
+        "basis": "进入作业台账到实浇输入框可填写",
+        "available": true,
+        "elapsedMs": 194,
+        "requests": {
+          "total": 4,
+          "network": 4,
+          "cached": 0
+        },
+        "crossStageRequests": 0,
+        "checks": [
+          {
+            "name": "脚本与接口新增传输（窗口内完成响应）",
+            "limit": 11500,
+            "unit": "bytes",
+            "actual": 9035,
+            "pass": true
+          },
+          {
+            "name": "首次可填写实浇耗时",
+            "limit": 650,
+            "unit": "ms",
+            "actual": 194,
+            "pass": true
+          }
+        ],
+        "pass": true
+      }
+    ],
+    "layout": {
+      "limit": 0.1,
+      "overall": 0,
+      "pass": true,
+      "perStage": [
+        {
+          "mark": "nav:home",
+          "cls": 0
+        },
+        {
+          "mark": "record:options",
+          "cls": 0
+        },
+        {
+          "mark": "nav:dispatch",
+          "cls": 0
+        },
+        {
+          "mark": "dispatch:ready",
+          "cls": 0
+        },
+        {
+          "mark": "dispatch:reloaded",
+          "cls": 0
+        },
+        {
+          "mark": "nav:ledger",
+          "cls": 0
+        },
+        {
+          "mark": "ledger:fillable",
+          "cls": 0
+        },
+        {
+          "mark": "ledger:watered",
+          "cls": 0
+        },
+        {
+          "mark": "nav:trace",
+          "cls": 0
+        },
+        {
+          "mark": "trace:ready",
+          "cls": 0
+        }
+      ]
+    },
+    "pass": true
+  },
+  "cold": {
+    "fillableMs": 194,
+    "screen": {
+      "width": 390,
+      "content": 390
+    },
+    "pageErrors": [],
+    "attribution": {
+      "requests": [
+        {
+          "requestId": "10687.2",
+          "callId": null,
+          "method": "GET",
+          "path": "/field.css",
+          "query": "",
+          "kind": "style",
+          "transferSize": 2968,
+          "encodedBodySize": 2668,
+          "fromCache": false,
+          "startedAt": 65.20000000298023,
+          "endedAt": 123.70000000298023,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": null,
+          "mimeType": "text/css",
+          "startStage": "page:start",
+          "endStage": "page:start",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.3",
+          "callId": null,
+          "method": "GET",
+          "path": "/assets/main-2647f877.js",
+          "query": "",
+          "kind": "script",
+          "transferSize": 6810,
+          "encodedBodySize": 6510,
+          "fromCache": false,
+          "startedAt": 65.90000000596046,
+          "endedAt": 132.59999999403954,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": null,
+          "mimeType": "text/javascript",
+          "startStage": "page:start",
+          "endStage": "page:start",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.6",
+          "callId": "c1",
+          "method": "GET",
+          "path": "/api/overview",
+          "query": "",
+          "kind": "api",
+          "transferSize": 2359,
+          "encodedBodySize": 2059,
+          "fromCache": false,
+          "startedAt": 143.09999999403954,
+          "endedAt": 200.29999999701977,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "revision": 3,
+            "at": "2026-12-01T10:00:00.000Z",
+            "plots": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "zone": "西线",
+                "planted": 48,
+                "x": 32,
+                "y": 42,
+                "soil": "碎石坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "urgent",
+                  "liters": 117,
+                  "basis": 3,
+                  "moisture": 11
+                },
+                "latest": {
+                  "id": 3,
+                  "plot": "ridge",
+                  "at": "2026-12-01T09:10:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 8,
+                  "moisture": 11,
+                  "symptoms": 0,
+                  "observer": "巡山甲",
+                  "note": "土层干裂，申请紧急补水"
+                }
+              },
+              {
+                "id": "terrace",
+                "name": "背阴台",
+                "zone": "西线",
+                "planted": 60,
+                "x": 132,
+                "y": 67,
+                "soil": "台地",
+                "species": "油松",
+                "risk": {
+                  "code": "review",
+                  "liters": 0,
+                  "basis": 1
+                },
+                "latest": {
+                  "id": 1,
+                  "plot": "terrace",
+                  "at": "2026-12-01T08:55:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 8,
+                  "moisture": 12,
+                  "symptoms": 4,
+                  "observer": "巡山甲",
+                  "note": "松针出现成片病斑"
+                }
+              },
+              {
+                "id": "saddle",
+                "name": "岭鞍口",
+                "zone": "中线",
+                "planted": 40,
+                "x": 221,
+                "y": 25,
+                "soil": "裸土坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "hollow",
+                "name": "榆树洼",
+                "zone": "东线",
+                "planted": 72,
+                "x": 287,
+                "y": 102,
+                "soil": "沟谷",
+                "species": "榆树",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "bank",
+                "name": "东堤坡",
+                "zone": "东线",
+                "planted": 54,
+                "x": 365,
+                "y": 47,
+                "soil": "砾质台地",
+                "species": "油松",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "grove",
+                "name": "低坳林",
+                "zone": "中线",
+                "planted": 64,
+                "x": 198,
+                "y": 158,
+                "soil": "缓坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "stale",
+                  "liters": 0,
+                  "basis": 2
+                },
+                "latest": {
+                  "id": 2,
+                  "plot": "grove",
+                  "at": "2026-11-25T08:55:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 6,
+                  "moisture": 7,
+                  "symptoms": 0,
+                  "observer": "巡山甲",
+                  "note": "巡查已间隔数日"
+                }
+              }
+            ],
+            "stations": [
+              {
+                "id": "west",
+                "name": "西侧蓄水点",
+                "capacity": 420,
+                "shift": 210,
+                "x": 37,
+                "y": 146,
+                "pool": {
+                  "capacity": 420,
+                  "shift": 210,
+                  "reserved": 0,
+                  "used": 0,
+                  "available": 420
+                }
+              },
+              {
+                "id": "east",
+                "name": "岭东蓄水点",
+                "capacity": 360,
+                "shift": 160,
+                "x": 359,
+                "y": 149,
+                "pool": {
+                  "capacity": 360,
+                  "shift": 160,
+                  "reserved": 0,
+                  "used": 0,
+                  "available": 360
+                }
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "page:start",
+          "endStage": "page:start",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.7",
+          "callId": null,
+          "method": "GET",
+          "path": "/favicon.ico",
+          "query": "",
+          "kind": "other",
+          "transferSize": 343,
+          "encodedBodySize": 43,
+          "fromCache": false,
+          "startedAt": 144.59999999403954,
+          "endedAt": 200.20000000298023,
+          "status": 404,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": null,
+          "mimeType": "application/json",
+          "startStage": "page:start",
+          "endStage": "page:start",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.8",
+          "callId": null,
+          "method": "GET",
+          "path": "/assets/record-d2a0033b.js",
+          "query": "",
+          "kind": "script",
+          "transferSize": 5899,
+          "encodedBodySize": 5599,
+          "fromCache": false,
+          "startedAt": 265.29999999701977,
+          "endedAt": 326.20000000298023,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": null,
+          "mimeType": "text/javascript",
+          "startStage": "nav:home",
+          "endStage": "nav:home",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.6",
+          "callId": "c2",
+          "method": "GET",
+          "path": "/api/overview",
+          "query": "",
+          "kind": "api",
+          "transferSize": 2359,
+          "encodedBodySize": 2059,
+          "fromCache": false,
+          "startedAt": 327.90000000596046,
+          "endedAt": 387.40000000596046,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "revision": 3,
+            "at": "2026-12-01T10:00:00.000Z",
+            "plots": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "zone": "西线",
+                "planted": 48,
+                "x": 32,
+                "y": 42,
+                "soil": "碎石坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "urgent",
+                  "liters": 117,
+                  "basis": 3,
+                  "moisture": 11
+                },
+                "latest": {
+                  "id": 3,
+                  "plot": "ridge",
+                  "at": "2026-12-01T09:10:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 8,
+                  "moisture": 11,
+                  "symptoms": 0,
+                  "observer": "巡山甲",
+                  "note": "土层干裂，申请紧急补水"
+                }
+              },
+              {
+                "id": "terrace",
+                "name": "背阴台",
+                "zone": "西线",
+                "planted": 60,
+                "x": 132,
+                "y": 67,
+                "soil": "台地",
+                "species": "油松",
+                "risk": {
+                  "code": "review",
+                  "liters": 0,
+                  "basis": 1
+                },
+                "latest": {
+                  "id": 1,
+                  "plot": "terrace",
+                  "at": "2026-12-01T08:55:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 8,
+                  "moisture": 12,
+                  "symptoms": 4,
+                  "observer": "巡山甲",
+                  "note": "松针出现成片病斑"
+                }
+              },
+              {
+                "id": "saddle",
+                "name": "岭鞍口",
+                "zone": "中线",
+                "planted": 40,
+                "x": 221,
+                "y": 25,
+                "soil": "裸土坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "hollow",
+                "name": "榆树洼",
+                "zone": "东线",
+                "planted": 72,
+                "x": 287,
+                "y": 102,
+                "soil": "沟谷",
+                "species": "榆树",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "bank",
+                "name": "东堤坡",
+                "zone": "东线",
+                "planted": 54,
+                "x": 365,
+                "y": 47,
+                "soil": "砾质台地",
+                "species": "油松",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "grove",
+                "name": "低坳林",
+                "zone": "中线",
+                "planted": 64,
+                "x": 198,
+                "y": 158,
+                "soil": "缓坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "stale",
+                  "liters": 0,
+                  "basis": 2
+                },
+                "latest": {
+                  "id": 2,
+                  "plot": "grove",
+                  "at": "2026-11-25T08:55:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 6,
+                  "moisture": 7,
+                  "symptoms": 0,
+                  "observer": "巡山甲",
+                  "note": "巡查已间隔数日"
+                }
+              }
+            ],
+            "stations": [
+              {
+                "id": "west",
+                "name": "西侧蓄水点",
+                "capacity": 420,
+                "shift": 210,
+                "x": 37,
+                "y": 146,
+                "pool": {
+                  "capacity": 420,
+                  "shift": 210,
+                  "reserved": 0,
+                  "used": 0,
+                  "available": 420
+                }
+              },
+              {
+                "id": "east",
+                "name": "岭东蓄水点",
+                "capacity": 360,
+                "shift": 160,
+                "x": 359,
+                "y": 149,
+                "pool": {
+                  "capacity": 360,
+                  "shift": 160,
+                  "reserved": 0,
+                  "used": 0,
+                  "available": 360
+                }
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:home",
+          "endStage": "nav:home",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.11",
+          "callId": null,
+          "method": "GET",
+          "path": "/assets/dispatch-ab70077d.js",
+          "query": "",
+          "kind": "script",
+          "transferSize": 3039,
+          "encodedBodySize": 2739,
+          "fromCache": false,
+          "startedAt": 480.20000000298023,
+          "endedAt": 536.7000000029802,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": null,
+          "mimeType": "text/javascript",
+          "startStage": "record:options",
+          "endStage": "nav:dispatch",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.12",
+          "callId": "c3",
+          "method": "GET",
+          "path": "/api/layout",
+          "query": "",
+          "kind": "api",
+          "transferSize": 1486,
+          "encodedBodySize": 1186,
+          "fromCache": false,
+          "startedAt": 538.2000000029802,
+          "endedAt": 591.2999999970198,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "plots": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "zone": "西线",
+                "planted": 48,
+                "x": 32,
+                "y": 42,
+                "soil": "碎石坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "terrace",
+                "name": "背阴台",
+                "zone": "西线",
+                "planted": 60,
+                "x": 132,
+                "y": 67,
+                "soil": "台地",
+                "species": "油松"
+              },
+              {
+                "id": "saddle",
+                "name": "岭鞍口",
+                "zone": "中线",
+                "planted": 40,
+                "x": 221,
+                "y": 25,
+                "soil": "裸土坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "hollow",
+                "name": "榆树洼",
+                "zone": "东线",
+                "planted": 72,
+                "x": 287,
+                "y": 102,
+                "soil": "沟谷",
+                "species": "榆树"
+              },
+              {
+                "id": "bank",
+                "name": "东堤坡",
+                "zone": "东线",
+                "planted": 54,
+                "x": 365,
+                "y": 47,
+                "soil": "砾质台地",
+                "species": "油松"
+              },
+              {
+                "id": "grove",
+                "name": "低坳林",
+                "zone": "中线",
+                "planted": 64,
+                "x": 198,
+                "y": 158,
+                "soil": "缓坡",
+                "species": "侧柏"
+              }
+            ],
+            "stations": [
+              {
+                "id": "west",
+                "name": "西侧蓄水点",
+                "capacity": 420,
+                "shift": 210,
+                "x": 37,
+                "y": 146
+              },
+              {
+                "id": "east",
+                "name": "岭东蓄水点",
+                "capacity": 360,
+                "shift": 160,
+                "x": 359,
+                "y": 149
+              }
+            ],
+            "segments": [
+              [
+                "west",
+                "ridge",
+                11,
+                34
+              ],
+              [
+                "west",
+                "terrace",
+                14,
+                20
+              ],
+              [
+                "ridge",
+                "terrace",
+                8,
+                22
+              ],
+              [
+                "terrace",
+                "saddle",
+                12,
+                56
+              ],
+              [
+                "terrace",
+                "grove",
+                13,
+                28
+              ],
+              [
+                "saddle",
+                "bank",
+                12,
+                36
+              ],
+              [
+                "saddle",
+                "hollow",
+                16,
+                45
+              ],
+              [
+                "grove",
+                "hollow",
+                9,
+                22
+              ],
+              [
+                "hollow",
+                "bank",
+                7,
+                16
+              ],
+              [
+                "east",
+                "hollow",
+                10,
+                14
+              ],
+              [
+                "east",
+                "bank",
+                15,
+                40
+              ],
+              [
+                "east",
+                "grove",
+                18,
+                30
+              ]
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:dispatch",
+          "endStage": "nav:dispatch",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.13",
+          "callId": "c4",
+          "method": "GET",
+          "path": "/api/plan",
+          "query": "?station=west",
+          "kind": "api",
+          "transferSize": 992,
+          "encodedBodySize": 692,
+          "fromCache": false,
+          "startedAt": 592.5999999940395,
+          "endedAt": 647.7000000029802,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "station": "west",
+            "revision": 3,
+            "picks": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "basis": 3,
+                "liters": 117
+              }
+            ],
+            "route": {
+              "minutes": 22,
+              "legs": [
+                {
+                  "from": "west",
+                  "to": "ridge",
+                  "minutes": 11,
+                  "path": [
+                    "west",
+                    "ridge"
+                  ]
+                },
+                {
+                  "from": "ridge",
+                  "to": "west",
+                  "minutes": 11,
+                  "path": [
+                    "ridge",
+                    "west"
+                  ]
+                }
+              ],
+              "feasible": true
+            },
+            "excluded": [
+              {
+                "id": "terrace",
+                "reason": "review",
+                "basis": 1
+              },
+              {
+                "id": "saddle",
+                "reason": "unseen",
+                "basis": null
+              },
+              {
+                "id": "hollow",
+                "reason": "unseen",
+                "basis": null
+              },
+              {
+                "id": "bank",
+                "reason": "unseen",
+                "basis": null
+              },
+              {
+                "id": "grove",
+                "reason": "stale",
+                "basis": 2
+              }
+            ],
+            "pool": {
+              "capacity": 420,
+              "shift": 210,
+              "reserved": 0,
+              "used": 0,
+              "available": 420,
+              "budget": 210
+            },
+            "stamp": "a954c87cda2f5b95055e1ef42d4699a2b79dd2754c9112777535b64e1cd3b84d",
+            "liters": 117
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:dispatch",
+          "endStage": "nav:dispatch",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.14",
+          "callId": "c5",
+          "method": "POST",
+          "path": "/api/write/issue",
+          "query": "",
+          "kind": "api",
+          "transferSize": 725,
+          "encodedBodySize": 425,
+          "fromCache": false,
+          "startedAt": 713.7000000029802,
+          "endedAt": 770.5999999940395,
+          "status": 201,
+          "failed": null,
+          "requestBody": {
+            "request": "field-e25a6de2-ffa5-43e4-a335-d0edac37cf52",
+            "data": {
+              "station": "west",
+              "stamp": "a954c87cda2f5b95055e1ef42d4699a2b79dd2754c9112777535b64e1cd3b84d",
+              "crew": "西坡作业班"
+            }
+          },
+          "responseBody": {
+            "revision": 4,
+            "value": {
+              "id": 1,
+              "status": "issued",
+              "station": "west",
+              "issuedAt": "2026-12-01T10:04:00.000Z",
+              "crew": "西坡作业班",
+              "picks": [
+                {
+                  "id": "ridge",
+                  "name": "青石岭",
+                  "basis": 3,
+                  "liters": 117
+                }
+              ],
+              "route": {
+                "minutes": 22,
+                "legs": [
+                  {
+                    "from": "west",
+                    "to": "ridge",
+                    "minutes": 11,
+                    "path": [
+                      "west",
+                      "ridge"
+                    ]
+                  },
+                  {
+                    "from": "ridge",
+                    "to": "west",
+                    "minutes": 11,
+                    "path": [
+                      "ridge",
+                      "west"
+                    ]
+                  }
+                ],
+                "feasible": true
+              },
+              "delivery": null,
+              "closedAt": null
+            },
+            "replayed": false
+          },
+          "mimeType": "application/json",
+          "startStage": "dispatch:ready",
+          "endStage": "dispatch:ready",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.12",
+          "callId": "c6",
+          "method": "GET",
+          "path": "/api/layout",
+          "query": "",
+          "kind": "api",
+          "transferSize": 1486,
+          "encodedBodySize": 1186,
+          "fromCache": false,
+          "startedAt": 773.2000000029802,
+          "endedAt": 826.9000000059605,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "plots": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "zone": "西线",
+                "planted": 48,
+                "x": 32,
+                "y": 42,
+                "soil": "碎石坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "terrace",
+                "name": "背阴台",
+                "zone": "西线",
+                "planted": 60,
+                "x": 132,
+                "y": 67,
+                "soil": "台地",
+                "species": "油松"
+              },
+              {
+                "id": "saddle",
+                "name": "岭鞍口",
+                "zone": "中线",
+                "planted": 40,
+                "x": 221,
+                "y": 25,
+                "soil": "裸土坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "hollow",
+                "name": "榆树洼",
+                "zone": "东线",
+                "planted": 72,
+                "x": 287,
+                "y": 102,
+                "soil": "沟谷",
+                "species": "榆树"
+              },
+              {
+                "id": "bank",
+                "name": "东堤坡",
+                "zone": "东线",
+                "planted": 54,
+                "x": 365,
+                "y": 47,
+                "soil": "砾质台地",
+                "species": "油松"
+              },
+              {
+                "id": "grove",
+                "name": "低坳林",
+                "zone": "中线",
+                "planted": 64,
+                "x": 198,
+                "y": 158,
+                "soil": "缓坡",
+                "species": "侧柏"
+              }
+            ],
+            "stations": [
+              {
+                "id": "west",
+                "name": "西侧蓄水点",
+                "capacity": 420,
+                "shift": 210,
+                "x": 37,
+                "y": 146
+              },
+              {
+                "id": "east",
+                "name": "岭东蓄水点",
+                "capacity": 360,
+                "shift": 160,
+                "x": 359,
+                "y": 149
+              }
+            ],
+            "segments": [
+              [
+                "west",
+                "ridge",
+                11,
+                34
+              ],
+              [
+                "west",
+                "terrace",
+                14,
+                20
+              ],
+              [
+                "ridge",
+                "terrace",
+                8,
+                22
+              ],
+              [
+                "terrace",
+                "saddle",
+                12,
+                56
+              ],
+              [
+                "terrace",
+                "grove",
+                13,
+                28
+              ],
+              [
+                "saddle",
+                "bank",
+                12,
+                36
+              ],
+              [
+                "saddle",
+                "hollow",
+                16,
+                45
+              ],
+              [
+                "grove",
+                "hollow",
+                9,
+                22
+              ],
+              [
+                "hollow",
+                "bank",
+                7,
+                16
+              ],
+              [
+                "east",
+                "hollow",
+                10,
+                14
+              ],
+              [
+                "east",
+                "bank",
+                15,
+                40
+              ],
+              [
+                "east",
+                "grove",
+                18,
+                30
+              ]
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "dispatch:ready",
+          "endStage": "dispatch:ready",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.13",
+          "callId": "c7",
+          "method": "GET",
+          "path": "/api/plan",
+          "query": "?station=west",
+          "kind": "api",
+          "transferSize": 812,
+          "encodedBodySize": 512,
+          "fromCache": false,
+          "startedAt": 828.5,
+          "endedAt": 886.7000000029802,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "station": "west",
+            "revision": 4,
+            "picks": [],
+            "route": null,
+            "excluded": [
+              {
+                "id": "ridge",
+                "reason": "active",
+                "basis": 3
+              },
+              {
+                "id": "terrace",
+                "reason": "review",
+                "basis": 1
+              },
+              {
+                "id": "saddle",
+                "reason": "unseen",
+                "basis": null
+              },
+              {
+                "id": "hollow",
+                "reason": "unseen",
+                "basis": null
+              },
+              {
+                "id": "bank",
+                "reason": "unseen",
+                "basis": null
+              },
+              {
+                "id": "grove",
+                "reason": "stale",
+                "basis": 2
+              }
+            ],
+            "pool": {
+              "capacity": 420,
+              "shift": 210,
+              "reserved": 117,
+              "used": 0,
+              "available": 303,
+              "budget": 210
+            },
+            "stamp": "21b6e20c3f37ceb0abe8a780c52a5a05305fc68616be0c1e8dd9b07206f8798e",
+            "liters": 0
+          },
+          "mimeType": "application/json",
+          "startStage": "dispatch:ready",
+          "endStage": "dispatch:ready",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.17",
+          "callId": null,
+          "method": "GET",
+          "path": "/assets/ledger-29519684.js",
+          "query": "",
+          "kind": "script",
+          "transferSize": 6124,
+          "encodedBodySize": 5824,
+          "fromCache": false,
+          "startedAt": 929.7999999970198,
+          "endedAt": 990.4000000059605,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": null,
+          "mimeType": "text/javascript",
+          "startStage": "dispatch:reloaded",
+          "endStage": "nav:ledger",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.18",
+          "callId": "c8",
+          "method": "GET",
+          "path": "/api/orders",
+          "query": "",
+          "kind": "api",
+          "transferSize": 730,
+          "encodedBodySize": 430,
+          "fromCache": false,
+          "startedAt": 992.0999999940395,
+          "endedAt": 1047.5,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "at": "2026-12-01T10:04:00.000Z",
+            "orders": [
+              {
+                "id": 1,
+                "status": "issued",
+                "station": "west",
+                "issuedAt": "2026-12-01T10:04:00.000Z",
+                "crew": "西坡作业班",
+                "picks": [
+                  {
+                    "id": "ridge",
+                    "name": "青石岭",
+                    "basis": 3,
+                    "liters": 117
+                  }
+                ],
+                "route": {
+                  "minutes": 22,
+                  "legs": [
+                    {
+                      "from": "west",
+                      "to": "ridge",
+                      "minutes": 11,
+                      "path": [
+                        "west",
+                        "ridge"
+                      ]
+                    },
+                    {
+                      "from": "ridge",
+                      "to": "west",
+                      "minutes": 11,
+                      "path": [
+                        "ridge",
+                        "west"
+                      ]
+                    }
+                  ],
+                  "feasible": true
+                },
+                "delivery": null,
+                "closedAt": null
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:ledger",
+          "endStage": "nav:ledger",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.12",
+          "callId": "c9",
+          "method": "GET",
+          "path": "/api/layout",
+          "query": "",
+          "kind": "api",
+          "transferSize": 1486,
+          "encodedBodySize": 1186,
+          "fromCache": false,
+          "startedAt": 992.7000000029802,
+          "endedAt": 1049.4000000059605,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "plots": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "zone": "西线",
+                "planted": 48,
+                "x": 32,
+                "y": 42,
+                "soil": "碎石坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "terrace",
+                "name": "背阴台",
+                "zone": "西线",
+                "planted": 60,
+                "x": 132,
+                "y": 67,
+                "soil": "台地",
+                "species": "油松"
+              },
+              {
+                "id": "saddle",
+                "name": "岭鞍口",
+                "zone": "中线",
+                "planted": 40,
+                "x": 221,
+                "y": 25,
+                "soil": "裸土坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "hollow",
+                "name": "榆树洼",
+                "zone": "东线",
+                "planted": 72,
+                "x": 287,
+                "y": 102,
+                "soil": "沟谷",
+                "species": "榆树"
+              },
+              {
+                "id": "bank",
+                "name": "东堤坡",
+                "zone": "东线",
+                "planted": 54,
+                "x": 365,
+                "y": 47,
+                "soil": "砾质台地",
+                "species": "油松"
+              },
+              {
+                "id": "grove",
+                "name": "低坳林",
+                "zone": "中线",
+                "planted": 64,
+                "x": 198,
+                "y": 158,
+                "soil": "缓坡",
+                "species": "侧柏"
+              }
+            ],
+            "stations": [
+              {
+                "id": "west",
+                "name": "西侧蓄水点",
+                "capacity": 420,
+                "shift": 210,
+                "x": 37,
+                "y": 146
+              },
+              {
+                "id": "east",
+                "name": "岭东蓄水点",
+                "capacity": 360,
+                "shift": 160,
+                "x": 359,
+                "y": 149
+              }
+            ],
+            "segments": [
+              [
+                "west",
+                "ridge",
+                11,
+                34
+              ],
+              [
+                "west",
+                "terrace",
+                14,
+                20
+              ],
+              [
+                "ridge",
+                "terrace",
+                8,
+                22
+              ],
+              [
+                "terrace",
+                "saddle",
+                12,
+                56
+              ],
+              [
+                "terrace",
+                "grove",
+                13,
+                28
+              ],
+              [
+                "saddle",
+                "bank",
+                12,
+                36
+              ],
+              [
+                "saddle",
+                "hollow",
+                16,
+                45
+              ],
+              [
+                "grove",
+                "hollow",
+                9,
+                22
+              ],
+              [
+                "hollow",
+                "bank",
+                7,
+                16
+              ],
+              [
+                "east",
+                "hollow",
+                10,
+                14
+              ],
+              [
+                "east",
+                "bank",
+                15,
+                40
+              ],
+              [
+                "east",
+                "grove",
+                18,
+                30
+              ]
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:ledger",
+          "endStage": "nav:ledger",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.20",
+          "callId": "c10",
+          "method": "GET",
+          "path": "/api/trace",
+          "query": "?plot=ridge",
+          "kind": "api",
+          "transferSize": 695,
+          "encodedBodySize": 395,
+          "fromCache": false,
+          "startedAt": 1051.2000000029802,
+          "endedAt": 1105.5,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "plot": "ridge",
+            "name": "青石岭",
+            "revision": 4,
+            "events": [
+              {
+                "kind": "observation",
+                "number": 3,
+                "at": "2026-12-01T09:10:00.000Z",
+                "includedAt": "2026-12-01T10:00:00.000Z",
+                "actor": "巡山甲",
+                "moisture": 11,
+                "note": "土层干裂，申请紧急补水",
+                "name": "现场巡查"
+              },
+              {
+                "kind": "issue",
+                "number": 1,
+                "at": "2026-12-01T10:04:00.000Z",
+                "actor": "西坡作业班",
+                "liters": 117,
+                "basis": 3,
+                "name": "签发预留"
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:ledger",
+          "endStage": "nav:ledger",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.21",
+          "callId": "c11",
+          "method": "POST",
+          "path": "/api/write/deliver",
+          "query": "",
+          "kind": "api",
+          "transferSize": 826,
+          "encodedBodySize": 526,
+          "fromCache": false,
+          "startedAt": 1180.2000000029802,
+          "endedAt": 1237.5,
+          "status": 201,
+          "failed": null,
+          "requestBody": {
+            "request": "field-1bc38649-33de-49e5-bb67-8dd273f48dfc",
+            "data": {
+              "id": 1,
+              "note": "按实浇量结算",
+              "at": "2026-12-01T10:05:00.000Z",
+              "delivery": [
+                {
+                  "id": "ridge",
+                  "liters": 100
+                }
+              ]
+            }
+          },
+          "responseBody": {
+            "revision": 5,
+            "value": {
+              "id": 1,
+              "status": "watered",
+              "station": "west",
+              "issuedAt": "2026-12-01T10:04:00.000Z",
+              "crew": "西坡作业班",
+              "picks": [
+                {
+                  "id": "ridge",
+                  "name": "青石岭",
+                  "basis": 3,
+                  "liters": 117
+                }
+              ],
+              "route": {
+                "minutes": 22,
+                "legs": [
+                  {
+                    "from": "west",
+                    "to": "ridge",
+                    "minutes": 11,
+                    "path": [
+                      "west",
+                      "ridge"
+                    ]
+                  },
+                  {
+                    "from": "ridge",
+                    "to": "west",
+                    "minutes": 11,
+                    "path": [
+                      "ridge",
+                      "west"
+                    ]
+                  }
+                ],
+                "feasible": true
+              },
+              "delivery": [
+                {
+                  "id": "ridge",
+                  "liters": 100
+                }
+              ],
+              "closedAt": null,
+              "wateredAt": "2026-12-01T10:05:00.000Z",
+              "deliveryNote": "按实浇量结算"
+            },
+            "replayed": false
+          },
+          "mimeType": "application/json",
+          "startStage": "ledger:fillable",
+          "endStage": "ledger:fillable",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.18",
+          "callId": "c12",
+          "method": "GET",
+          "path": "/api/orders",
+          "query": "",
+          "kind": "api",
+          "transferSize": 831,
+          "encodedBodySize": 531,
+          "fromCache": false,
+          "startedAt": 1239.7000000029802,
+          "endedAt": 1295.5,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "at": "2026-12-01T10:06:00.000Z",
+            "orders": [
+              {
+                "id": 1,
+                "status": "watered",
+                "station": "west",
+                "issuedAt": "2026-12-01T10:04:00.000Z",
+                "crew": "西坡作业班",
+                "picks": [
+                  {
+                    "id": "ridge",
+                    "name": "青石岭",
+                    "basis": 3,
+                    "liters": 117
+                  }
+                ],
+                "route": {
+                  "minutes": 22,
+                  "legs": [
+                    {
+                      "from": "west",
+                      "to": "ridge",
+                      "minutes": 11,
+                      "path": [
+                        "west",
+                        "ridge"
+                      ]
+                    },
+                    {
+                      "from": "ridge",
+                      "to": "west",
+                      "minutes": 11,
+                      "path": [
+                        "ridge",
+                        "west"
+                      ]
+                    }
+                  ],
+                  "feasible": true
+                },
+                "delivery": [
+                  {
+                    "id": "ridge",
+                    "liters": 100
+                  }
+                ],
+                "closedAt": null,
+                "wateredAt": "2026-12-01T10:05:00.000Z",
+                "deliveryNote": "按实浇量结算"
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "ledger:fillable",
+          "endStage": "ledger:fillable",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.12",
+          "callId": "c13",
+          "method": "GET",
+          "path": "/api/layout",
+          "query": "",
+          "kind": "api",
+          "transferSize": 1486,
+          "encodedBodySize": 1186,
+          "fromCache": false,
+          "startedAt": 1240.2000000029802,
+          "endedAt": 1297.7000000029802,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "plots": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "zone": "西线",
+                "planted": 48,
+                "x": 32,
+                "y": 42,
+                "soil": "碎石坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "terrace",
+                "name": "背阴台",
+                "zone": "西线",
+                "planted": 60,
+                "x": 132,
+                "y": 67,
+                "soil": "台地",
+                "species": "油松"
+              },
+              {
+                "id": "saddle",
+                "name": "岭鞍口",
+                "zone": "中线",
+                "planted": 40,
+                "x": 221,
+                "y": 25,
+                "soil": "裸土坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "hollow",
+                "name": "榆树洼",
+                "zone": "东线",
+                "planted": 72,
+                "x": 287,
+                "y": 102,
+                "soil": "沟谷",
+                "species": "榆树"
+              },
+              {
+                "id": "bank",
+                "name": "东堤坡",
+                "zone": "东线",
+                "planted": 54,
+                "x": 365,
+                "y": 47,
+                "soil": "砾质台地",
+                "species": "油松"
+              },
+              {
+                "id": "grove",
+                "name": "低坳林",
+                "zone": "中线",
+                "planted": 64,
+                "x": 198,
+                "y": 158,
+                "soil": "缓坡",
+                "species": "侧柏"
+              }
+            ],
+            "stations": [
+              {
+                "id": "west",
+                "name": "西侧蓄水点",
+                "capacity": 420,
+                "shift": 210,
+                "x": 37,
+                "y": 146
+              },
+              {
+                "id": "east",
+                "name": "岭东蓄水点",
+                "capacity": 360,
+                "shift": 160,
+                "x": 359,
+                "y": 149
+              }
+            ],
+            "segments": [
+              [
+                "west",
+                "ridge",
+                11,
+                34
+              ],
+              [
+                "west",
+                "terrace",
+                14,
+                20
+              ],
+              [
+                "ridge",
+                "terrace",
+                8,
+                22
+              ],
+              [
+                "terrace",
+                "saddle",
+                12,
+                56
+              ],
+              [
+                "terrace",
+                "grove",
+                13,
+                28
+              ],
+              [
+                "saddle",
+                "bank",
+                12,
+                36
+              ],
+              [
+                "saddle",
+                "hollow",
+                16,
+                45
+              ],
+              [
+                "grove",
+                "hollow",
+                9,
+                22
+              ],
+              [
+                "hollow",
+                "bank",
+                7,
+                16
+              ],
+              [
+                "east",
+                "hollow",
+                10,
+                14
+              ],
+              [
+                "east",
+                "bank",
+                15,
+                40
+              ],
+              [
+                "east",
+                "grove",
+                18,
+                30
+              ]
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "ledger:fillable",
+          "endStage": "ledger:fillable",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.20",
+          "callId": "c14",
+          "method": "GET",
+          "path": "/api/trace",
+          "query": "?plot=ridge",
+          "kind": "api",
+          "transferSize": 841,
+          "encodedBodySize": 541,
+          "fromCache": false,
+          "startedAt": 1298.9000000059605,
+          "endedAt": 1353.2999999970198,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "plot": "ridge",
+            "name": "青石岭",
+            "revision": 5,
+            "events": [
+              {
+                "kind": "observation",
+                "number": 3,
+                "at": "2026-12-01T09:10:00.000Z",
+                "includedAt": "2026-12-01T10:00:00.000Z",
+                "actor": "巡山甲",
+                "moisture": 11,
+                "note": "土层干裂，申请紧急补水",
+                "name": "现场巡查"
+              },
+              {
+                "kind": "issue",
+                "number": 1,
+                "at": "2026-12-01T10:04:00.000Z",
+                "actor": "西坡作业班",
+                "liters": 117,
+                "basis": 3,
+                "name": "签发预留"
+              },
+              {
+                "kind": "delivery",
+                "number": 1,
+                "at": "2026-12-01T10:05:00.000Z",
+                "actor": "西坡作业班",
+                "liters": 100,
+                "note": "按实浇量结算",
+                "name": "实浇"
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "ledger:fillable",
+          "endStage": "ledger:fillable",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10687.6",
+          "callId": "c15",
+          "method": "GET",
+          "path": "/api/overview",
+          "query": "",
+          "kind": "api",
+          "transferSize": 2361,
+          "encodedBodySize": 2061,
+          "fromCache": false,
+          "startedAt": 1408.2999999970198,
+          "endedAt": 1464.2999999970198,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "revision": 5,
+            "at": "2026-12-01T10:06:00.000Z",
+            "plots": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "zone": "西线",
+                "planted": 48,
+                "x": 32,
+                "y": 42,
+                "soil": "碎石坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "urgent",
+                  "liters": 117,
+                  "basis": 3,
+                  "moisture": 11
+                },
+                "latest": {
+                  "id": 3,
+                  "plot": "ridge",
+                  "at": "2026-12-01T09:10:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 8,
+                  "moisture": 11,
+                  "symptoms": 0,
+                  "observer": "巡山甲",
+                  "note": "土层干裂，申请紧急补水"
+                }
+              },
+              {
+                "id": "terrace",
+                "name": "背阴台",
+                "zone": "西线",
+                "planted": 60,
+                "x": 132,
+                "y": 67,
+                "soil": "台地",
+                "species": "油松",
+                "risk": {
+                  "code": "review",
+                  "liters": 0,
+                  "basis": 1
+                },
+                "latest": {
+                  "id": 1,
+                  "plot": "terrace",
+                  "at": "2026-12-01T08:55:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 8,
+                  "moisture": 12,
+                  "symptoms": 4,
+                  "observer": "巡山甲",
+                  "note": "松针出现成片病斑"
+                }
+              },
+              {
+                "id": "saddle",
+                "name": "岭鞍口",
+                "zone": "中线",
+                "planted": 40,
+                "x": 221,
+                "y": 25,
+                "soil": "裸土坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "hollow",
+                "name": "榆树洼",
+                "zone": "东线",
+                "planted": 72,
+                "x": 287,
+                "y": 102,
+                "soil": "沟谷",
+                "species": "榆树",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "bank",
+                "name": "东堤坡",
+                "zone": "东线",
+                "planted": 54,
+                "x": 365,
+                "y": 47,
+                "soil": "砾质台地",
+                "species": "油松",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "grove",
+                "name": "低坳林",
+                "zone": "中线",
+                "planted": 64,
+                "x": 198,
+                "y": 158,
+                "soil": "缓坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "stale",
+                  "liters": 0,
+                  "basis": 2
+                },
+                "latest": {
+                  "id": 2,
+                  "plot": "grove",
+                  "at": "2026-11-25T08:55:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 6,
+                  "moisture": 7,
+                  "symptoms": 0,
+                  "observer": "巡山甲",
+                  "note": "巡查已间隔数日"
+                }
+              }
+            ],
+            "stations": [
+              {
+                "id": "west",
+                "name": "西侧蓄水点",
+                "capacity": 420,
+                "shift": 210,
+                "x": 37,
+                "y": 146,
+                "pool": {
+                  "capacity": 420,
+                  "shift": 210,
+                  "reserved": 0,
+                  "used": 100,
+                  "available": 320
+                }
+              },
+              {
+                "id": "east",
+                "name": "岭东蓄水点",
+                "capacity": 360,
+                "shift": 160,
+                "x": 359,
+                "y": 149,
+                "pool": {
+                  "capacity": 360,
+                  "shift": 160,
+                  "reserved": 0,
+                  "used": 0,
+                  "available": 360
+                }
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "ledger:watered",
+          "endStage": "ledger:watered"
+        },
+        {
+          "requestId": "10687.18",
+          "callId": "c16",
+          "method": "GET",
+          "path": "/api/orders",
+          "query": "",
+          "kind": "api",
+          "transferSize": 831,
+          "encodedBodySize": 531,
+          "fromCache": false,
+          "startedAt": 1510.0999999940395,
+          "endedAt": 1566.0999999940395,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "at": "2026-12-01T10:06:00.000Z",
+            "orders": [
+              {
+                "id": 1,
+                "status": "watered",
+                "station": "west",
+                "issuedAt": "2026-12-01T10:04:00.000Z",
+                "crew": "西坡作业班",
+                "picks": [
+                  {
+                    "id": "ridge",
+                    "name": "青石岭",
+                    "basis": 3,
+                    "liters": 117
+                  }
+                ],
+                "route": {
+                  "minutes": 22,
+                  "legs": [
+                    {
+                      "from": "west",
+                      "to": "ridge",
+                      "minutes": 11,
+                      "path": [
+                        "west",
+                        "ridge"
+                      ]
+                    },
+                    {
+                      "from": "ridge",
+                      "to": "west",
+                      "minutes": 11,
+                      "path": [
+                        "ridge",
+                        "west"
+                      ]
+                    }
+                  ],
+                  "feasible": true
+                },
+                "delivery": [
+                  {
+                    "id": "ridge",
+                    "liters": 100
+                  }
+                ],
+                "closedAt": null,
+                "wateredAt": "2026-12-01T10:05:00.000Z",
+                "deliveryNote": "按实浇量结算"
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "ledger:watered",
+          "endStage": "ledger:watered"
+        },
+        {
+          "requestId": "10687.12",
+          "callId": "c17",
+          "method": "GET",
+          "path": "/api/layout",
+          "query": "",
+          "kind": "api",
+          "transferSize": 1486,
+          "encodedBodySize": 1186,
+          "fromCache": false,
+          "startedAt": 1510.2000000029802,
+          "endedAt": 1567.9000000059605,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "plots": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "zone": "西线",
+                "planted": 48,
+                "x": 32,
+                "y": 42,
+                "soil": "碎石坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "terrace",
+                "name": "背阴台",
+                "zone": "西线",
+                "planted": 60,
+                "x": 132,
+                "y": 67,
+                "soil": "台地",
+                "species": "油松"
+              },
+              {
+                "id": "saddle",
+                "name": "岭鞍口",
+                "zone": "中线",
+                "planted": 40,
+                "x": 221,
+                "y": 25,
+                "soil": "裸土坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "hollow",
+                "name": "榆树洼",
+                "zone": "东线",
+                "planted": 72,
+                "x": 287,
+                "y": 102,
+                "soil": "沟谷",
+                "species": "榆树"
+              },
+              {
+                "id": "bank",
+                "name": "东堤坡",
+                "zone": "东线",
+                "planted": 54,
+                "x": 365,
+                "y": 47,
+                "soil": "砾质台地",
+                "species": "油松"
+              },
+              {
+                "id": "grove",
+                "name": "低坳林",
+                "zone": "中线",
+                "planted": 64,
+                "x": 198,
+                "y": 158,
+                "soil": "缓坡",
+                "species": "侧柏"
+              }
+            ],
+            "stations": [
+              {
+                "id": "west",
+                "name": "西侧蓄水点",
+                "capacity": 420,
+                "shift": 210,
+                "x": 37,
+                "y": 146
+              },
+              {
+                "id": "east",
+                "name": "岭东蓄水点",
+                "capacity": 360,
+                "shift": 160,
+                "x": 359,
+                "y": 149
+              }
+            ],
+            "segments": [
+              [
+                "west",
+                "ridge",
+                11,
+                34
+              ],
+              [
+                "west",
+                "terrace",
+                14,
+                20
+              ],
+              [
+                "ridge",
+                "terrace",
+                8,
+                22
+              ],
+              [
+                "terrace",
+                "saddle",
+                12,
+                56
+              ],
+              [
+                "terrace",
+                "grove",
+                13,
+                28
+              ],
+              [
+                "saddle",
+                "bank",
+                12,
+                36
+              ],
+              [
+                "saddle",
+                "hollow",
+                16,
+                45
+              ],
+              [
+                "grove",
+                "hollow",
+                9,
+                22
+              ],
+              [
+                "hollow",
+                "bank",
+                7,
+                16
+              ],
+              [
+                "east",
+                "hollow",
+                10,
+                14
+              ],
+              [
+                "east",
+                "bank",
+                15,
+                40
+              ],
+              [
+                "east",
+                "grove",
+                18,
+                30
+              ]
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "ledger:watered",
+          "endStage": "ledger:watered"
+        },
+        {
+          "requestId": "10687.20",
+          "callId": "c18",
+          "method": "GET",
+          "path": "/api/trace",
+          "query": "?plot=ridge",
+          "kind": "api",
+          "transferSize": 841,
+          "encodedBodySize": 541,
+          "fromCache": false,
+          "startedAt": 1569.5999999940395,
+          "endedAt": 1625,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "plot": "ridge",
+            "name": "青石岭",
+            "revision": 5,
+            "events": [
+              {
+                "kind": "observation",
+                "number": 3,
+                "at": "2026-12-01T09:10:00.000Z",
+                "includedAt": "2026-12-01T10:00:00.000Z",
+                "actor": "巡山甲",
+                "moisture": 11,
+                "note": "土层干裂，申请紧急补水",
+                "name": "现场巡查"
+              },
+              {
+                "kind": "issue",
+                "number": 1,
+                "at": "2026-12-01T10:04:00.000Z",
+                "actor": "西坡作业班",
+                "liters": 117,
+                "basis": 3,
+                "name": "签发预留"
+              },
+              {
+                "kind": "delivery",
+                "number": 1,
+                "at": "2026-12-01T10:05:00.000Z",
+                "actor": "西坡作业班",
+                "liters": 100,
+                "note": "按实浇量结算",
+                "name": "实浇"
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "ledger:watered",
+          "endStage": "ledger:watered"
+        },
+        {
+          "requestId": "10687.20",
+          "callId": "c19",
+          "method": "GET",
+          "path": "/api/trace",
+          "query": "?plot=ridge",
+          "kind": "api",
+          "transferSize": 841,
+          "encodedBodySize": 541,
+          "fromCache": false,
+          "startedAt": 1678.0999999940395,
+          "endedAt": 1730.9000000059605,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "plot": "ridge",
+            "name": "青石岭",
+            "revision": 5,
+            "events": [
+              {
+                "kind": "observation",
+                "number": 3,
+                "at": "2026-12-01T09:10:00.000Z",
+                "includedAt": "2026-12-01T10:00:00.000Z",
+                "actor": "巡山甲",
+                "moisture": 11,
+                "note": "土层干裂，申请紧急补水",
+                "name": "现场巡查"
+              },
+              {
+                "kind": "issue",
+                "number": 1,
+                "at": "2026-12-01T10:04:00.000Z",
+                "actor": "西坡作业班",
+                "liters": 117,
+                "basis": 3,
+                "name": "签发预留"
+              },
+              {
+                "kind": "delivery",
+                "number": 1,
+                "at": "2026-12-01T10:05:00.000Z",
+                "actor": "西坡作业班",
+                "liters": 100,
+                "note": "按实浇量结算",
+                "name": "实浇"
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:trace",
+          "endStage": "nav:trace",
+          "crossesStages": false
+        }
+      ],
+      "marks": [
+        {
+          "name": "page:start",
+          "time": 0
+        },
+        {
+          "name": "nav:home",
+          "time": 247.79999999701977
+        },
+        {
+          "name": "record:options",
+          "time": 454.59999999403954
+        },
+        {
+          "name": "nav:dispatch",
+          "time": 482.40000000596046
+        },
+        {
+          "name": "dispatch:ready",
+          "time": 667.2999999970198
+        },
+        {
+          "name": "dispatch:reloaded",
+          "time": 899.2999999970198
+        },
+        {
+          "name": "nav:ledger",
+          "time": 933.2999999970198
+        },
+        {
+          "name": "ledger:fillable",
+          "time": 1126.9000000059605
+        },
+        {
+          "name": "ledger:watered",
+          "time": 1363.2000000029802
+        },
+        {
+          "name": "nav:trace",
+          "time": 1676.7000000029802
+        },
+        {
+          "name": "trace:ready",
+          "time": 1733.5999999940395
+        }
+      ],
+      "stages": [
+        {
+          "stage": "cold-start",
+          "title": "冷启动：文档与入口块（目录出现前）",
+          "lowerMark": "page:start",
+          "upperMark": "nav:home",
+          "lowerTime": 0,
+          "upperTime": 247.79999999701977,
+          "elapsedMs": 248,
+          "requests": 4,
+          "networkRequests": 4,
+          "cachedRequests": 0,
+          "scripts": {
+            "requests": 1,
+            "transfer": 6810,
+            "cachedBytes": 0,
+            "response": 6510,
+            "paths": [
+              "/assets/main-2647f877.js"
+            ]
+          },
+          "api": {
+            "requests": 1,
+            "transfer": 2359,
+            "response": 2059,
+            "paths": [
+              "/api/overview"
+            ]
+          },
+          "crossStage": [],
+          "items": [
+            {
+              "method": "GET",
+              "path": "/field.css",
+              "query": "",
+              "kind": "style",
+              "transferSize": 2968,
+              "encodedBodySize": 2668,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "page:start",
+              "endStage": "page:start",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/assets/main-2647f877.js",
+              "query": "",
+              "kind": "script",
+              "transferSize": 6810,
+              "encodedBodySize": 6510,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "page:start",
+              "endStage": "page:start",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/overview",
+              "query": "",
+              "kind": "api",
+              "transferSize": 2359,
+              "encodedBodySize": 2059,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "page:start",
+              "endStage": "page:start",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/favicon.ico",
+              "query": "",
+              "kind": "other",
+              "transferSize": 343,
+              "encodedBodySize": 43,
+              "fromCache": false,
+              "status": 404,
+              "failed": null,
+              "startStage": "page:start",
+              "endStage": "page:start",
+              "request": null
+            }
+          ]
+        },
+        {
+          "stage": "catalog-to-options",
+          "title": "目录到可选单",
+          "lowerMark": "nav:home",
+          "upperMark": "record:options",
+          "lowerTime": 247.79999999701977,
+          "upperTime": 454.59999999403954,
+          "elapsedMs": 207,
+          "requests": 2,
+          "networkRequests": 2,
+          "cachedRequests": 0,
+          "scripts": {
+            "requests": 1,
+            "transfer": 5899,
+            "cachedBytes": 0,
+            "response": 5599,
+            "paths": [
+              "/assets/record-d2a0033b.js"
+            ]
+          },
+          "api": {
+            "requests": 1,
+            "transfer": 2359,
+            "response": 2059,
+            "paths": [
+              "/api/overview"
+            ]
+          },
+          "crossStage": [],
+          "items": [
+            {
+              "method": "GET",
+              "path": "/assets/record-d2a0033b.js",
+              "query": "",
+              "kind": "script",
+              "transferSize": 5899,
+              "encodedBodySize": 5599,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:home",
+              "endStage": "nav:home",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/overview",
+              "query": "",
+              "kind": "api",
+              "transferSize": 2359,
+              "encodedBodySize": 2059,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:home",
+              "endStage": "nav:home",
+              "request": null
+            }
+          ]
+        },
+        {
+          "stage": "dispatch-preview",
+          "title": "派工预览（方案与水量读数）",
+          "lowerMark": "nav:dispatch",
+          "upperMark": "dispatch:ready",
+          "lowerTime": 482.40000000596046,
+          "upperTime": 667.2999999970198,
+          "elapsedMs": 185,
+          "requests": 3,
+          "networkRequests": 3,
+          "cachedRequests": 0,
+          "scripts": {
+            "requests": 1,
+            "transfer": 3039,
+            "cachedBytes": 0,
+            "response": 2739,
+            "paths": [
+              "/assets/dispatch-ab70077d.js"
+            ]
+          },
+          "api": {
+            "requests": 2,
+            "transfer": 2478,
+            "response": 1878,
+            "paths": [
+              "/api/layout",
+              "/api/plan?station=west"
+            ]
+          },
+          "crossStage": [],
+          "items": [
+            {
+              "method": "GET",
+              "path": "/assets/dispatch-ab70077d.js",
+              "query": "",
+              "kind": "script",
+              "transferSize": 3039,
+              "encodedBodySize": 2739,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "record:options",
+              "endStage": "nav:dispatch",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/layout",
+              "query": "",
+              "kind": "api",
+              "transferSize": 1486,
+              "encodedBodySize": 1186,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:dispatch",
+              "endStage": "nav:dispatch",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/plan",
+              "query": "?station=west",
+              "kind": "api",
+              "transferSize": 992,
+              "encodedBodySize": 692,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:dispatch",
+              "endStage": "nav:dispatch",
+              "request": null
+            }
+          ]
+        },
+        {
+          "stage": "issue-confirm",
+          "title": "签发正式确认",
+          "lowerMark": "nav:dispatch",
+          "upperMark": "dispatch:reloaded",
+          "lowerTime": 482.40000000596046,
+          "upperTime": 899.2999999970198,
+          "elapsedMs": 417,
+          "requests": 3,
+          "networkRequests": 3,
+          "cachedRequests": 0,
+          "scripts": {
+            "requests": 0,
+            "transfer": 0,
+            "cachedBytes": 0,
+            "response": 0,
+            "paths": []
+          },
+          "api": {
+            "requests": 3,
+            "transfer": 3023,
+            "response": 2123,
+            "paths": [
+              "/api/write/issue",
+              "/api/layout",
+              "/api/plan?station=west"
+            ]
+          },
+          "crossStage": [],
+          "items": [
+            {
+              "method": "POST",
+              "path": "/api/write/issue",
+              "query": "",
+              "kind": "api",
+              "transferSize": 725,
+              "encodedBodySize": 425,
+              "fromCache": false,
+              "status": 201,
+              "failed": null,
+              "startStage": "dispatch:ready",
+              "endStage": "dispatch:ready",
+              "request": "field-e25a6de2-ffa5-43e4-a335-d0edac37cf52"
+            },
+            {
+              "method": "GET",
+              "path": "/api/layout",
+              "query": "",
+              "kind": "api",
+              "transferSize": 1486,
+              "encodedBodySize": 1186,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "dispatch:ready",
+              "endStage": "dispatch:ready",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/plan",
+              "query": "?station=west",
+              "kind": "api",
+              "transferSize": 812,
+              "encodedBodySize": 512,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "dispatch:ready",
+              "endStage": "dispatch:ready",
+              "request": null
+            }
+          ]
+        },
+        {
+          "stage": "ledger-to-fillable",
+          "title": "打开台账到首次可填实浇",
+          "lowerMark": "nav:ledger",
+          "upperMark": "ledger:fillable",
+          "lowerTime": 933.2999999970198,
+          "upperTime": 1126.9000000059605,
+          "elapsedMs": 194,
+          "requests": 4,
+          "networkRequests": 4,
+          "cachedRequests": 0,
+          "scripts": {
+            "requests": 1,
+            "transfer": 6124,
+            "cachedBytes": 0,
+            "response": 5824,
+            "paths": [
+              "/assets/ledger-29519684.js"
+            ]
+          },
+          "api": {
+            "requests": 3,
+            "transfer": 2911,
+            "response": 2011,
+            "paths": [
+              "/api/orders",
+              "/api/layout",
+              "/api/trace?plot=ridge"
+            ]
+          },
+          "crossStage": [],
+          "items": [
+            {
+              "method": "GET",
+              "path": "/assets/ledger-29519684.js",
+              "query": "",
+              "kind": "script",
+              "transferSize": 6124,
+              "encodedBodySize": 5824,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "dispatch:reloaded",
+              "endStage": "nav:ledger",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/orders",
+              "query": "",
+              "kind": "api",
+              "transferSize": 730,
+              "encodedBodySize": 430,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:ledger",
+              "endStage": "nav:ledger",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/layout",
+              "query": "",
+              "kind": "api",
+              "transferSize": 1486,
+              "encodedBodySize": 1186,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:ledger",
+              "endStage": "nav:ledger",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/trace",
+              "query": "?plot=ridge",
+              "kind": "api",
+              "transferSize": 695,
+              "encodedBodySize": 395,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:ledger",
+              "endStage": "nav:ledger",
+              "request": null
+            }
+          ]
+        },
+        {
+          "stage": "deliver-booked",
+          "title": "登记实浇确实入账",
+          "lowerMark": "nav:ledger",
+          "upperMark": "ledger:watered",
+          "lowerTime": 933.2999999970198,
+          "upperTime": 1363.2000000029802,
+          "elapsedMs": 430,
+          "requests": 4,
+          "networkRequests": 4,
+          "cachedRequests": 0,
+          "scripts": {
+            "requests": 0,
+            "transfer": 0,
+            "cachedBytes": 0,
+            "response": 0,
+            "paths": []
+          },
+          "api": {
+            "requests": 4,
+            "transfer": 3984,
+            "response": 2784,
+            "paths": [
+              "/api/write/deliver",
+              "/api/orders",
+              "/api/layout",
+              "/api/trace?plot=ridge"
+            ]
+          },
+          "crossStage": [],
+          "items": [
+            {
+              "method": "POST",
+              "path": "/api/write/deliver",
+              "query": "",
+              "kind": "api",
+              "transferSize": 826,
+              "encodedBodySize": 526,
+              "fromCache": false,
+              "status": 201,
+              "failed": null,
+              "startStage": "ledger:fillable",
+              "endStage": "ledger:fillable",
+              "request": "field-1bc38649-33de-49e5-bb67-8dd273f48dfc"
+            },
+            {
+              "method": "GET",
+              "path": "/api/orders",
+              "query": "",
+              "kind": "api",
+              "transferSize": 831,
+              "encodedBodySize": 531,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "ledger:fillable",
+              "endStage": "ledger:fillable",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/layout",
+              "query": "",
+              "kind": "api",
+              "transferSize": 1486,
+              "encodedBodySize": 1186,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "ledger:fillable",
+              "endStage": "ledger:fillable",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/trace",
+              "query": "?plot=ridge",
+              "kind": "api",
+              "transferSize": 841,
+              "encodedBodySize": 541,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "ledger:fillable",
+              "endStage": "ledger:fillable",
+              "request": null
+            }
+          ]
+        },
+        {
+          "stage": "trace-found",
+          "title": "追溯查到记录",
+          "lowerMark": "nav:trace",
+          "upperMark": "trace:ready",
+          "lowerTime": 1676.7000000029802,
+          "upperTime": 1733.5999999940395,
+          "elapsedMs": 57,
+          "requests": 1,
+          "networkRequests": 1,
+          "cachedRequests": 0,
+          "scripts": {
+            "requests": 0,
+            "transfer": 0,
+            "cachedBytes": 0,
+            "response": 0,
+            "paths": []
+          },
+          "api": {
+            "requests": 1,
+            "transfer": 841,
+            "response": 541,
+            "paths": [
+              "/api/trace?plot=ridge"
+            ]
+          },
+          "crossStage": [],
+          "items": [
+            {
+              "method": "GET",
+              "path": "/api/trace",
+              "query": "?plot=ridge",
+              "kind": "api",
+              "transferSize": 841,
+              "encodedBodySize": 541,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:trace",
+              "endStage": "nav:trace",
+              "request": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "warm": {
+    "screen": {
+      "width": 390,
+      "content": 390
+    },
+    "attribution": {
+      "requests": [
+        {
+          "requestId": "10686.2",
+          "callId": null,
+          "method": "GET",
+          "path": "/field.css",
+          "query": "",
+          "kind": "style",
+          "transferSize": 2968,
+          "encodedBodySize": 2668,
+          "fromCache": false,
+          "startedAt": 68.8999999910593,
+          "endedAt": 125.09999999403954,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": null,
+          "mimeType": "text/css",
+          "startStage": "page:start",
+          "endStage": "page:start",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10686.3",
+          "callId": null,
+          "method": "GET",
+          "path": "/assets/main-2647f877.js",
+          "query": "",
+          "kind": "script",
+          "transferSize": 0,
+          "encodedBodySize": 6510,
+          "fromCache": true,
+          "startedAt": 69.3999999910593,
+          "endedAt": 70.5,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": null,
+          "mimeType": "text/javascript",
+          "startStage": "page:start",
+          "endStage": "page:start",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10686.6",
+          "callId": "c1",
+          "method": "GET",
+          "path": "/api/overview",
+          "query": "",
+          "kind": "api",
+          "transferSize": 2361,
+          "encodedBodySize": 2061,
+          "fromCache": false,
+          "startedAt": 129.3999999910593,
+          "endedAt": 188.8999999910593,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "revision": 5,
+            "at": "2026-12-01T10:06:00.000Z",
+            "plots": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "zone": "西线",
+                "planted": 48,
+                "x": 32,
+                "y": 42,
+                "soil": "碎石坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "urgent",
+                  "liters": 117,
+                  "basis": 3,
+                  "moisture": 11
+                },
+                "latest": {
+                  "id": 3,
+                  "plot": "ridge",
+                  "at": "2026-12-01T09:10:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 8,
+                  "moisture": 11,
+                  "symptoms": 0,
+                  "observer": "巡山甲",
+                  "note": "土层干裂，申请紧急补水"
+                }
+              },
+              {
+                "id": "terrace",
+                "name": "背阴台",
+                "zone": "西线",
+                "planted": 60,
+                "x": 132,
+                "y": 67,
+                "soil": "台地",
+                "species": "油松",
+                "risk": {
+                  "code": "review",
+                  "liters": 0,
+                  "basis": 1
+                },
+                "latest": {
+                  "id": 1,
+                  "plot": "terrace",
+                  "at": "2026-12-01T08:55:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 8,
+                  "moisture": 12,
+                  "symptoms": 4,
+                  "observer": "巡山甲",
+                  "note": "松针出现成片病斑"
+                }
+              },
+              {
+                "id": "saddle",
+                "name": "岭鞍口",
+                "zone": "中线",
+                "planted": 40,
+                "x": 221,
+                "y": 25,
+                "soil": "裸土坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "hollow",
+                "name": "榆树洼",
+                "zone": "东线",
+                "planted": 72,
+                "x": 287,
+                "y": 102,
+                "soil": "沟谷",
+                "species": "榆树",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "bank",
+                "name": "东堤坡",
+                "zone": "东线",
+                "planted": 54,
+                "x": 365,
+                "y": 47,
+                "soil": "砾质台地",
+                "species": "油松",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "grove",
+                "name": "低坳林",
+                "zone": "中线",
+                "planted": 64,
+                "x": 198,
+                "y": 158,
+                "soil": "缓坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "stale",
+                  "liters": 0,
+                  "basis": 2
+                },
+                "latest": {
+                  "id": 2,
+                  "plot": "grove",
+                  "at": "2026-11-25T08:55:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 6,
+                  "moisture": 7,
+                  "symptoms": 0,
+                  "observer": "巡山甲",
+                  "note": "巡查已间隔数日"
+                }
+              }
+            ],
+            "stations": [
+              {
+                "id": "west",
+                "name": "西侧蓄水点",
+                "capacity": 420,
+                "shift": 210,
+                "x": 37,
+                "y": 146,
+                "pool": {
+                  "capacity": 420,
+                  "shift": 210,
+                  "reserved": 0,
+                  "used": 100,
+                  "available": 320
+                }
+              },
+              {
+                "id": "east",
+                "name": "岭东蓄水点",
+                "capacity": 360,
+                "shift": 160,
+                "x": 359,
+                "y": 149,
+                "pool": {
+                  "capacity": 360,
+                  "shift": 160,
+                  "reserved": 0,
+                  "used": 0,
+                  "available": 360
+                }
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "page:start",
+          "endStage": "page:start",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10686.7",
+          "callId": null,
+          "method": "GET",
+          "path": "/assets/record-d2a0033b.js",
+          "query": "",
+          "kind": "script",
+          "transferSize": 0,
+          "encodedBodySize": 5599,
+          "fromCache": true,
+          "startedAt": 246.09999999403954,
+          "endedAt": 247.5,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": null,
+          "mimeType": "text/javascript",
+          "startStage": "nav:home",
+          "endStage": "nav:home",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10686.6",
+          "callId": "c2",
+          "method": "GET",
+          "path": "/api/overview",
+          "query": "",
+          "kind": "api",
+          "transferSize": 2361,
+          "encodedBodySize": 2061,
+          "fromCache": false,
+          "startedAt": 257.29999999701977,
+          "endedAt": 315.69999998807907,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "revision": 5,
+            "at": "2026-12-01T10:06:00.000Z",
+            "plots": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "zone": "西线",
+                "planted": 48,
+                "x": 32,
+                "y": 42,
+                "soil": "碎石坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "urgent",
+                  "liters": 117,
+                  "basis": 3,
+                  "moisture": 11
+                },
+                "latest": {
+                  "id": 3,
+                  "plot": "ridge",
+                  "at": "2026-12-01T09:10:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 8,
+                  "moisture": 11,
+                  "symptoms": 0,
+                  "observer": "巡山甲",
+                  "note": "土层干裂，申请紧急补水"
+                }
+              },
+              {
+                "id": "terrace",
+                "name": "背阴台",
+                "zone": "西线",
+                "planted": 60,
+                "x": 132,
+                "y": 67,
+                "soil": "台地",
+                "species": "油松",
+                "risk": {
+                  "code": "review",
+                  "liters": 0,
+                  "basis": 1
+                },
+                "latest": {
+                  "id": 1,
+                  "plot": "terrace",
+                  "at": "2026-12-01T08:55:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 8,
+                  "moisture": 12,
+                  "symptoms": 4,
+                  "observer": "巡山甲",
+                  "note": "松针出现成片病斑"
+                }
+              },
+              {
+                "id": "saddle",
+                "name": "岭鞍口",
+                "zone": "中线",
+                "planted": 40,
+                "x": 221,
+                "y": 25,
+                "soil": "裸土坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "hollow",
+                "name": "榆树洼",
+                "zone": "东线",
+                "planted": 72,
+                "x": 287,
+                "y": 102,
+                "soil": "沟谷",
+                "species": "榆树",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "bank",
+                "name": "东堤坡",
+                "zone": "东线",
+                "planted": 54,
+                "x": 365,
+                "y": 47,
+                "soil": "砾质台地",
+                "species": "油松",
+                "risk": {
+                  "code": "unseen",
+                  "liters": 0,
+                  "basis": null
+                },
+                "latest": null
+              },
+              {
+                "id": "grove",
+                "name": "低坳林",
+                "zone": "中线",
+                "planted": 64,
+                "x": 198,
+                "y": 158,
+                "soil": "缓坡",
+                "species": "侧柏",
+                "risk": {
+                  "code": "stale",
+                  "liters": 0,
+                  "basis": 2
+                },
+                "latest": {
+                  "id": 2,
+                  "plot": "grove",
+                  "at": "2026-11-25T08:55:00.000Z",
+                  "receivedAt": "2026-12-01T10:00:00.000Z",
+                  "sampled": 10,
+                  "alive": 6,
+                  "moisture": 7,
+                  "symptoms": 0,
+                  "observer": "巡山甲",
+                  "note": "巡查已间隔数日"
+                }
+              }
+            ],
+            "stations": [
+              {
+                "id": "west",
+                "name": "西侧蓄水点",
+                "capacity": 420,
+                "shift": 210,
+                "x": 37,
+                "y": 146,
+                "pool": {
+                  "capacity": 420,
+                  "shift": 210,
+                  "reserved": 0,
+                  "used": 100,
+                  "available": 320
+                }
+              },
+              {
+                "id": "east",
+                "name": "岭东蓄水点",
+                "capacity": 360,
+                "shift": 160,
+                "x": 359,
+                "y": 149,
+                "pool": {
+                  "capacity": 360,
+                  "shift": 160,
+                  "reserved": 0,
+                  "used": 0,
+                  "available": 360
+                }
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:home",
+          "endStage": "nav:home",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10686.10",
+          "callId": null,
+          "method": "GET",
+          "path": "/assets/dispatch-ab70077d.js",
+          "query": "",
+          "kind": "script",
+          "transferSize": 0,
+          "encodedBodySize": 2739,
+          "fromCache": true,
+          "startedAt": 360.69999998807907,
+          "endedAt": 361.8999999910593,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": null,
+          "mimeType": "text/javascript",
+          "startStage": "record:options",
+          "endStage": "record:options"
+        },
+        {
+          "requestId": "10686.11",
+          "callId": "c3",
+          "method": "GET",
+          "path": "/api/layout",
+          "query": "",
+          "kind": "api",
+          "transferSize": 1486,
+          "encodedBodySize": 1186,
+          "fromCache": false,
+          "startedAt": 373.8999999910593,
+          "endedAt": 426.69999998807907,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "plots": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "zone": "西线",
+                "planted": 48,
+                "x": 32,
+                "y": 42,
+                "soil": "碎石坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "terrace",
+                "name": "背阴台",
+                "zone": "西线",
+                "planted": 60,
+                "x": 132,
+                "y": 67,
+                "soil": "台地",
+                "species": "油松"
+              },
+              {
+                "id": "saddle",
+                "name": "岭鞍口",
+                "zone": "中线",
+                "planted": 40,
+                "x": 221,
+                "y": 25,
+                "soil": "裸土坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "hollow",
+                "name": "榆树洼",
+                "zone": "东线",
+                "planted": 72,
+                "x": 287,
+                "y": 102,
+                "soil": "沟谷",
+                "species": "榆树"
+              },
+              {
+                "id": "bank",
+                "name": "东堤坡",
+                "zone": "东线",
+                "planted": 54,
+                "x": 365,
+                "y": 47,
+                "soil": "砾质台地",
+                "species": "油松"
+              },
+              {
+                "id": "grove",
+                "name": "低坳林",
+                "zone": "中线",
+                "planted": 64,
+                "x": 198,
+                "y": 158,
+                "soil": "缓坡",
+                "species": "侧柏"
+              }
+            ],
+            "stations": [
+              {
+                "id": "west",
+                "name": "西侧蓄水点",
+                "capacity": 420,
+                "shift": 210,
+                "x": 37,
+                "y": 146
+              },
+              {
+                "id": "east",
+                "name": "岭东蓄水点",
+                "capacity": 360,
+                "shift": 160,
+                "x": 359,
+                "y": 149
+              }
+            ],
+            "segments": [
+              [
+                "west",
+                "ridge",
+                11,
+                34
+              ],
+              [
+                "west",
+                "terrace",
+                14,
+                20
+              ],
+              [
+                "ridge",
+                "terrace",
+                8,
+                22
+              ],
+              [
+                "terrace",
+                "saddle",
+                12,
+                56
+              ],
+              [
+                "terrace",
+                "grove",
+                13,
+                28
+              ],
+              [
+                "saddle",
+                "bank",
+                12,
+                36
+              ],
+              [
+                "saddle",
+                "hollow",
+                16,
+                45
+              ],
+              [
+                "grove",
+                "hollow",
+                9,
+                22
+              ],
+              [
+                "hollow",
+                "bank",
+                7,
+                16
+              ],
+              [
+                "east",
+                "hollow",
+                10,
+                14
+              ],
+              [
+                "east",
+                "bank",
+                15,
+                40
+              ],
+              [
+                "east",
+                "grove",
+                18,
+                30
+              ]
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:dispatch",
+          "endStage": "nav:dispatch",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10686.12",
+          "callId": "c4",
+          "method": "GET",
+          "path": "/api/plan",
+          "query": "?station=west",
+          "kind": "api",
+          "transferSize": 812,
+          "encodedBodySize": 512,
+          "fromCache": false,
+          "startedAt": 428.29999999701977,
+          "endedAt": 481.5,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "station": "west",
+            "revision": 5,
+            "picks": [],
+            "route": null,
+            "excluded": [
+              {
+                "id": "ridge",
+                "reason": "active",
+                "basis": 3
+              },
+              {
+                "id": "terrace",
+                "reason": "review",
+                "basis": 1
+              },
+              {
+                "id": "saddle",
+                "reason": "unseen",
+                "basis": null
+              },
+              {
+                "id": "hollow",
+                "reason": "unseen",
+                "basis": null
+              },
+              {
+                "id": "bank",
+                "reason": "unseen",
+                "basis": null
+              },
+              {
+                "id": "grove",
+                "reason": "stale",
+                "basis": 2
+              }
+            ],
+            "pool": {
+              "capacity": 420,
+              "shift": 210,
+              "reserved": 0,
+              "used": 100,
+              "available": 320,
+              "budget": 210
+            },
+            "stamp": "2bf4a92949fb71fb5e03a94eef88ec3c22f145713988426425555a9971892795",
+            "liters": 0
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:dispatch",
+          "endStage": "nav:dispatch",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10686.13",
+          "callId": null,
+          "method": "GET",
+          "path": "/assets/ledger-29519684.js",
+          "query": "",
+          "kind": "script",
+          "transferSize": 0,
+          "encodedBodySize": 5824,
+          "fromCache": true,
+          "startedAt": 575.6999999880791,
+          "endedAt": 577,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": null,
+          "mimeType": "text/javascript",
+          "startStage": "dispatch:ready",
+          "endStage": "dispatch:ready"
+        },
+        {
+          "requestId": "10686.14",
+          "callId": "c5",
+          "method": "GET",
+          "path": "/api/orders",
+          "query": "",
+          "kind": "api",
+          "transferSize": 831,
+          "encodedBodySize": 531,
+          "fromCache": false,
+          "startedAt": 590.3999999910593,
+          "endedAt": 647.2999999970198,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "at": "2026-12-01T10:06:00.000Z",
+            "orders": [
+              {
+                "id": 1,
+                "status": "watered",
+                "station": "west",
+                "issuedAt": "2026-12-01T10:04:00.000Z",
+                "crew": "西坡作业班",
+                "picks": [
+                  {
+                    "id": "ridge",
+                    "name": "青石岭",
+                    "basis": 3,
+                    "liters": 117
+                  }
+                ],
+                "route": {
+                  "minutes": 22,
+                  "legs": [
+                    {
+                      "from": "west",
+                      "to": "ridge",
+                      "minutes": 11,
+                      "path": [
+                        "west",
+                        "ridge"
+                      ]
+                    },
+                    {
+                      "from": "ridge",
+                      "to": "west",
+                      "minutes": 11,
+                      "path": [
+                        "ridge",
+                        "west"
+                      ]
+                    }
+                  ],
+                  "feasible": true
+                },
+                "delivery": [
+                  {
+                    "id": "ridge",
+                    "liters": 100
+                  }
+                ],
+                "closedAt": null,
+                "wateredAt": "2026-12-01T10:05:00.000Z",
+                "deliveryNote": "按实浇量结算"
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:ledger",
+          "endStage": "nav:ledger",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10686.11",
+          "callId": "c6",
+          "method": "GET",
+          "path": "/api/layout",
+          "query": "",
+          "kind": "api",
+          "transferSize": 1486,
+          "encodedBodySize": 1186,
+          "fromCache": false,
+          "startedAt": 590.5,
+          "endedAt": 647.2999999970198,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "plots": [
+              {
+                "id": "ridge",
+                "name": "青石岭",
+                "zone": "西线",
+                "planted": 48,
+                "x": 32,
+                "y": 42,
+                "soil": "碎石坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "terrace",
+                "name": "背阴台",
+                "zone": "西线",
+                "planted": 60,
+                "x": 132,
+                "y": 67,
+                "soil": "台地",
+                "species": "油松"
+              },
+              {
+                "id": "saddle",
+                "name": "岭鞍口",
+                "zone": "中线",
+                "planted": 40,
+                "x": 221,
+                "y": 25,
+                "soil": "裸土坡",
+                "species": "侧柏"
+              },
+              {
+                "id": "hollow",
+                "name": "榆树洼",
+                "zone": "东线",
+                "planted": 72,
+                "x": 287,
+                "y": 102,
+                "soil": "沟谷",
+                "species": "榆树"
+              },
+              {
+                "id": "bank",
+                "name": "东堤坡",
+                "zone": "东线",
+                "planted": 54,
+                "x": 365,
+                "y": 47,
+                "soil": "砾质台地",
+                "species": "油松"
+              },
+              {
+                "id": "grove",
+                "name": "低坳林",
+                "zone": "中线",
+                "planted": 64,
+                "x": 198,
+                "y": 158,
+                "soil": "缓坡",
+                "species": "侧柏"
+              }
+            ],
+            "stations": [
+              {
+                "id": "west",
+                "name": "西侧蓄水点",
+                "capacity": 420,
+                "shift": 210,
+                "x": 37,
+                "y": 146
+              },
+              {
+                "id": "east",
+                "name": "岭东蓄水点",
+                "capacity": 360,
+                "shift": 160,
+                "x": 359,
+                "y": 149
+              }
+            ],
+            "segments": [
+              [
+                "west",
+                "ridge",
+                11,
+                34
+              ],
+              [
+                "west",
+                "terrace",
+                14,
+                20
+              ],
+              [
+                "ridge",
+                "terrace",
+                8,
+                22
+              ],
+              [
+                "terrace",
+                "saddle",
+                12,
+                56
+              ],
+              [
+                "terrace",
+                "grove",
+                13,
+                28
+              ],
+              [
+                "saddle",
+                "bank",
+                12,
+                36
+              ],
+              [
+                "saddle",
+                "hollow",
+                16,
+                45
+              ],
+              [
+                "grove",
+                "hollow",
+                9,
+                22
+              ],
+              [
+                "hollow",
+                "bank",
+                7,
+                16
+              ],
+              [
+                "east",
+                "hollow",
+                10,
+                14
+              ],
+              [
+                "east",
+                "bank",
+                15,
+                40
+              ],
+              [
+                "east",
+                "grove",
+                18,
+                30
+              ]
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:ledger",
+          "endStage": "nav:ledger",
+          "crossesStages": false
+        },
+        {
+          "requestId": "10686.16",
+          "callId": "c7",
+          "method": "GET",
+          "path": "/api/trace",
+          "query": "?plot=ridge",
+          "kind": "api",
+          "transferSize": 841,
+          "encodedBodySize": 541,
+          "fromCache": false,
+          "startedAt": 649,
+          "endedAt": 703.6999999880791,
+          "status": 200,
+          "failed": null,
+          "requestBody": null,
+          "responseBody": {
+            "plot": "ridge",
+            "name": "青石岭",
+            "revision": 5,
+            "events": [
+              {
+                "kind": "observation",
+                "number": 3,
+                "at": "2026-12-01T09:10:00.000Z",
+                "includedAt": "2026-12-01T10:00:00.000Z",
+                "actor": "巡山甲",
+                "moisture": 11,
+                "note": "土层干裂，申请紧急补水",
+                "name": "现场巡查"
+              },
+              {
+                "kind": "issue",
+                "number": 1,
+                "at": "2026-12-01T10:04:00.000Z",
+                "actor": "西坡作业班",
+                "liters": 117,
+                "basis": 3,
+                "name": "签发预留"
+              },
+              {
+                "kind": "delivery",
+                "number": 1,
+                "at": "2026-12-01T10:05:00.000Z",
+                "actor": "西坡作业班",
+                "liters": 100,
+                "note": "按实浇量结算",
+                "name": "实浇"
+              }
+            ]
+          },
+          "mimeType": "application/json",
+          "startStage": "nav:ledger",
+          "endStage": "nav:ledger",
+          "crossesStages": false
+        }
+      ],
+      "marks": [
+        {
+          "name": "page:start",
+          "time": 0
+        },
+        {
+          "name": "nav:home",
+          "time": 214.09999999403954
+        },
+        {
+          "name": "record:options",
+          "time": 343.19999998807907
+        },
+        {
+          "name": "nav:dispatch",
+          "time": 363.69999998807907
+        },
+        {
+          "name": "dispatch:ready",
+          "time": 548.1999999880791
+        },
+        {
+          "name": "nav:ledger",
+          "time": 578.5999999940395
+        },
+        {
+          "name": "ledger:fillable",
+          "time": 756.7999999970198
+        }
+      ],
+      "stages": [
+        {
+          "stage": "cold-start",
+          "title": "冷启动：文档与入口块（目录出现前）",
+          "lowerMark": "page:start",
+          "upperMark": "nav:home",
+          "lowerTime": 0,
+          "upperTime": 214.09999999403954,
+          "elapsedMs": 214,
+          "requests": 3,
+          "networkRequests": 2,
+          "cachedRequests": 1,
+          "scripts": {
+            "requests": 1,
+            "transfer": 0,
+            "cachedBytes": 6510,
+            "response": 6510,
+            "paths": [
+              "/assets/main-2647f877.js"
+            ]
+          },
+          "api": {
+            "requests": 1,
+            "transfer": 2361,
+            "response": 2061,
+            "paths": [
+              "/api/overview"
+            ]
+          },
+          "crossStage": [],
+          "items": [
+            {
+              "method": "GET",
+              "path": "/field.css",
+              "query": "",
+              "kind": "style",
+              "transferSize": 2968,
+              "encodedBodySize": 2668,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "page:start",
+              "endStage": "page:start",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/assets/main-2647f877.js",
+              "query": "",
+              "kind": "script",
+              "transferSize": 0,
+              "encodedBodySize": 6510,
+              "fromCache": true,
+              "status": 200,
+              "failed": null,
+              "startStage": "page:start",
+              "endStage": "page:start",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/overview",
+              "query": "",
+              "kind": "api",
+              "transferSize": 2361,
+              "encodedBodySize": 2061,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "page:start",
+              "endStage": "page:start",
+              "request": null
+            }
+          ]
+        },
+        {
+          "stage": "catalog-to-options",
+          "title": "目录到可选单",
+          "lowerMark": "nav:home",
+          "upperMark": "record:options",
+          "lowerTime": 214.09999999403954,
+          "upperTime": 343.19999998807907,
+          "elapsedMs": 129,
+          "requests": 2,
+          "networkRequests": 1,
+          "cachedRequests": 1,
+          "scripts": {
+            "requests": 1,
+            "transfer": 0,
+            "cachedBytes": 5599,
+            "response": 5599,
+            "paths": [
+              "/assets/record-d2a0033b.js"
+            ]
+          },
+          "api": {
+            "requests": 1,
+            "transfer": 2361,
+            "response": 2061,
+            "paths": [
+              "/api/overview"
+            ]
+          },
+          "crossStage": [],
+          "items": [
+            {
+              "method": "GET",
+              "path": "/assets/record-d2a0033b.js",
+              "query": "",
+              "kind": "script",
+              "transferSize": 0,
+              "encodedBodySize": 5599,
+              "fromCache": true,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:home",
+              "endStage": "nav:home",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/overview",
+              "query": "",
+              "kind": "api",
+              "transferSize": 2361,
+              "encodedBodySize": 2061,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:home",
+              "endStage": "nav:home",
+              "request": null
+            }
+          ]
+        },
+        {
+          "stage": "dispatch-preview",
+          "title": "派工预览（方案与水量读数）",
+          "lowerMark": "nav:dispatch",
+          "upperMark": "dispatch:ready",
+          "lowerTime": 363.69999998807907,
+          "upperTime": 548.1999999880791,
+          "elapsedMs": 185,
+          "requests": 2,
+          "networkRequests": 2,
+          "cachedRequests": 0,
+          "scripts": {
+            "requests": 0,
+            "transfer": 0,
+            "cachedBytes": 0,
+            "response": 0,
+            "paths": []
+          },
+          "api": {
+            "requests": 2,
+            "transfer": 2298,
+            "response": 1698,
+            "paths": [
+              "/api/layout",
+              "/api/plan?station=west"
+            ]
+          },
+          "crossStage": [],
+          "items": [
+            {
+              "method": "GET",
+              "path": "/api/layout",
+              "query": "",
+              "kind": "api",
+              "transferSize": 1486,
+              "encodedBodySize": 1186,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:dispatch",
+              "endStage": "nav:dispatch",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/plan",
+              "query": "?station=west",
+              "kind": "api",
+              "transferSize": 812,
+              "encodedBodySize": 512,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:dispatch",
+              "endStage": "nav:dispatch",
+              "request": null
+            }
+          ]
+        },
+        {
+          "stage": "issue-confirm",
+          "title": "签发正式确认",
+          "lowerMark": "nav:dispatch",
+          "upperMark": "dispatch:reloaded",
+          "lowerTime": 363.69999998807907,
+          "upperTime": null,
+          "elapsedMs": null,
+          "requests": 0,
+          "networkRequests": 0,
+          "cachedRequests": 0,
+          "scripts": {
+            "requests": 0,
+            "transfer": 0,
+            "cachedBytes": 0,
+            "response": 0,
+            "paths": []
+          },
+          "api": {
+            "requests": 0,
+            "transfer": 0,
+            "response": 0,
+            "paths": []
+          },
+          "crossStage": [],
+          "items": []
+        },
+        {
+          "stage": "ledger-to-fillable",
+          "title": "打开台账到首次可填实浇",
+          "lowerMark": "nav:ledger",
+          "upperMark": "ledger:fillable",
+          "lowerTime": 578.5999999940395,
+          "upperTime": 756.7999999970198,
+          "elapsedMs": 178,
+          "requests": 3,
+          "networkRequests": 3,
+          "cachedRequests": 0,
+          "scripts": {
+            "requests": 0,
+            "transfer": 0,
+            "cachedBytes": 0,
+            "response": 0,
+            "paths": []
+          },
+          "api": {
+            "requests": 3,
+            "transfer": 3158,
+            "response": 2258,
+            "paths": [
+              "/api/orders",
+              "/api/layout",
+              "/api/trace?plot=ridge"
+            ]
+          },
+          "crossStage": [],
+          "items": [
+            {
+              "method": "GET",
+              "path": "/api/orders",
+              "query": "",
+              "kind": "api",
+              "transferSize": 831,
+              "encodedBodySize": 531,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:ledger",
+              "endStage": "nav:ledger",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/layout",
+              "query": "",
+              "kind": "api",
+              "transferSize": 1486,
+              "encodedBodySize": 1186,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:ledger",
+              "endStage": "nav:ledger",
+              "request": null
+            },
+            {
+              "method": "GET",
+              "path": "/api/trace",
+              "query": "?plot=ridge",
+              "kind": "api",
+              "transferSize": 841,
+              "encodedBodySize": 541,
+              "fromCache": false,
+              "status": 200,
+              "failed": null,
+              "startStage": "nav:ledger",
+              "endStage": "nav:ledger",
+              "request": null
+            }
+          ]
+        },
+        {
+          "stage": "deliver-booked",
+          "title": "登记实浇确实入账",
+          "lowerMark": "nav:ledger",
+          "upperMark": "ledger:watered",
+          "lowerTime": 578.5999999940395,
+          "upperTime": null,
+          "elapsedMs": null,
+          "requests": 0,
+          "networkRequests": 0,
+          "cachedRequests": 0,
+          "scripts": {
+            "requests": 0,
+            "transfer": 0,
+            "cachedBytes": 0,
+            "response": 0,
+            "paths": []
+          },
+          "api": {
+            "requests": 0,
+            "transfer": 0,
+            "response": 0,
+            "paths": []
+          },
+          "crossStage": [],
+          "items": []
+        },
+        {
+          "stage": "trace-found",
+          "title": "追溯查到记录",
+          "lowerMark": "nav:trace",
+          "upperMark": "trace:ready",
+          "lowerTime": null,
+          "upperTime": null,
+          "elapsedMs": null,
+          "requests": 0,
+          "networkRequests": 0,
+          "cachedRequests": 0,
+          "scripts": {
+            "requests": 0,
+            "transfer": 0,
+            "cachedBytes": 0,
+            "response": 0,
+            "paths": []
+          },
+          "api": {
+            "requests": 0,
+            "transfer": 0,
+            "response": 0,
+            "paths": []
+          },
+          "crossStage": [],
+          "items": []
+        }
+      ]
+    }
+  },
+  "probes": [
+    {
+      "id": "issue-swallowed",
+      "title": "签发受理后未收到回执（服务器已办理）",
+      "receipt": "页面未抛错",
+      "request": "field-fd2560a0-c16d-4f5c-a6e9-e32ab7f45213",
+      "reopened": {
+        "orderStatus": "issued",
+        "hasIssuedForm": 1
+      },
+      "serverOrderId": 1,
+      "conclusion": "recoverable",
+      "detail": "重开台账找到已生效派工 #1，办理号 field-fd2560a0-c16d-4f5c-a6e9-e32ab7f45213"
+    },
+    {
+      "id": "issue-dropped",
+      "title": "签发请求未送达（受理前中断）",
+      "receipt": "页面未抛错",
+      "reopened": {
+        "orderStatus": null,
+        "hasIssuedForm": 0,
+        "empty": true
+      },
+      "serverIssuedCount": 0,
+      "conclusion": "not-effective",
+      "detail": "服务器无派工记录，重开无可办派工，确认未生效，可重新签发"
+    },
+    {
+      "id": "delivery-swallowed",
+      "title": "实浇登记受理后未收到回执（服务器已办理）",
+      "receipt": "页面未抛错",
+      "request": "field-f86ca8d1-4d5d-4430-a1a5-eb21bd2ef78f",
+      "reopened": {
+        "orderStatus": "watered",
+        "hasIssuedForm": 0
+      },
+      "serverStatus": "watered",
+      "conclusion": "recoverable",
+      "detail": "重开台账找到已入账实浇，派工 #1 状态 watered，办理号 field-f86ca8d1-4d5d-4430-a1a5-eb21bd2ef78f"
+    },
+    {
+      "id": "stale-issue",
+      "title": "返回旧页用过期依据签发",
+      "notice": "巡查或水量已变化，请重新核对",
+      "request": "field-e13ac4ba-b92f-4a54-8e7c-f5764ab74057",
+      "acceptedRequest": null,
+      "rejectedStatus": 409,
+      "rejectedCode": "stale",
+      "serverOrderCount": 1,
+      "conclusion": "rejected",
+      "detail": "服务器以 409 stale 正式驳回旧依据（办理号 field-e13ac4ba-b92f-4a54-8e7c-f5764ab74057），原派工 #1 不受影响"
+    },
+    {
+      "id": "no-transaction",
+      "title": "只打开台账、无正式办理的对照",
+      "postCount": 0,
+      "conclusion": "insufficient-material",
+      "detail": "没有任何签发或实浇办理，最末台账即便结构一致也不能作为功能对比依据"
+    }
+  ]
+}
